@@ -1,0 +1,2592 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sunrise Dessert — Homemade Artisan Cookies | Sampang, Madura</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Fraunces & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#FFFDF9',
+            sand: '#FAF4EA',
+            sandhover: '#F3E7D5',
+            borderwarm: '#EFE6D8',
+            amberwarm: '#D97706',
+            caramel: '#B45309',
+            espresso: '#2C1810',
+            cocoa: '#6B5344',
+            sage: '#15803D',
+          },
+          fontFamily: {
+            display: ['Fraunces', 'Georgia', 'serif'],
+            sans: ['Plus Jakarta Sans', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+          },
+          boxShadow: {
+            'card': '0 4px 20px -2px rgba(44, 24, 16, 0.06)',
+            'soft': '0 14px 34px -8px rgba(44, 24, 16, 0.10)',
+            'glow': '0 10px 24px -5px rgba(217, 119, 6, 0.30)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #FFFDF9;
+      color: #2C1810;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+    .font-display {
+      font-family: 'Fraunces', Georgia, serif;
+    }
+    ::-webkit-scrollbar {
+      width: 7px;
+      height: 7px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FAF4EA;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #DFCBB0;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #D97706;
+    }
+    @keyframes floatGentle {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    .animate-float {
+      animation: floatGentle 4.5s ease-in-out infinite;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="bg-cream text-espresso antialiased selection:bg-amber-200 selection:text-espresso">
+
+  <!-- ==================== CLEAN STOREFRONT HEADER ==================== -->
+  <header class="sticky top-0 z-40 bg-cream/95 backdrop-blur-md border-b border-borderwarm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between gap-3 h-20">
+        
+        <!-- Brand Logo -->
+        <a href="#" class="flex items-center gap-3 group shrink-0">
+          <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-amber-500 to-caramel flex items-center justify-center text-white shadow-glow group-hover:scale-105 transition-transform">
+            <!-- Inline SVG Cookie Icon -->
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2a10 10 0 1 0 10 10 4 4 0 0 1-5-5 4 4 0 0 1-5-5" />
+              <path d="M8.5 8.5v.01" />
+              <path d="M16 15.5v.01" />
+              <path d="M12 12v.01" />
+              <path d="M11 17v.01" />
+              <path d="M7 14v.01" />
+            </svg>
+          </div>
+          <div>
+            <span id="navBrandName" class="font-display font-bold text-lg sm:text-xl tracking-tight text-espresso block leading-none">Sunrise Dessert</span>
+            <span id="navBrandSubtitle" class="text-[11px] font-medium text-cocoa tracking-wide block mt-1">Homemade Artisan Cookies • Sampang, Madura</span>
+          </div>
+        </a>
+
+        <!-- Desktop Real-Time Search Bar -->
+        <div class="hidden md:block relative flex-1 max-w-md mx-4">
+          <svg class="w-4 h-4 text-cocoa absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8" /><path d="m21 21-4.3-4.3" />
+          </svg>
+          <input
+            type="text"
+            id="headerSearchInput"
+            oninput="syncSearchInputs(this.value)"
+            placeholder="Cari soft cookies, nastar, atau hampers..."
+            class="w-full pl-10 pr-4 py-2.5 rounded-2xl bg-white border border-borderwarm text-sm text-espresso placeholder:text-cocoa/60 focus:outline-none focus:ring-2 focus:ring-amberwarm transition-all"
+          />
+        </div>
+
+        <!-- Anchor Links + Cart Button (Zero Admin Buttons Shown) -->
+        <div class="flex items-center gap-4 sm:gap-6 shrink-0">
+          <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold text-cocoa">
+            <a href="#menu" class="hover:text-amberwarm transition-colors">Menu Cookies</a>
+            <a href="#cara-pesan" class="hover:text-amberwarm transition-colors">Cara Pesan</a>
+          </nav>
+
+          <button
+            type="button"
+            onclick="toggleCart(true)"
+            class="relative inline-flex items-center gap-2.5 px-4 sm:px-5 py-2.5 rounded-2xl bg-espresso hover:bg-[#3D2318] text-white text-sm font-semibold shadow-soft transition-all active:scale-95"
+          >
+            <svg class="w-4 h-4 text-amber-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" /><path d="M3 6h18" /><path d="M16 10a4 4 0 0 1-8 0" />
+            </svg>
+            <span>Keranjang</span>
+            <span id="cartBadge" class="inline-flex items-center justify-center min-w-[22px] h-[22px] px-1.5 text-xs font-bold bg-amber-400 text-espresso rounded-full">0</span>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section class="relative overflow-hidden pt-8 pb-14 sm:pt-14 sm:pb-20">
+    <div class="absolute top-0 right-0 -translate-y-1/4 translate-x-1/4 w-[460px] h-[460px] bg-amber-300/20 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute bottom-0 left-0 translate-y-1/4 -translate-x-1/4 w-[360px] h-[360px] bg-orange-200/20 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        
+        <!-- Left Content -->
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-100/80 border border-amber-500/25 text-caramel text-xs sm:text-sm font-semibold">
+            <span class="w-2 h-2 rounded-full bg-amberwarm animate-pulse"></span>
+            <span>Freshly Baked • Made to Order</span>
+          </div>
+
+          <h1 class="font-display text-3xl sm:text-5xl lg:text-[52px] font-bold text-espresso leading-[1.15] tracking-tight">
+            Homemade Cookies <span class="text-amberwarm italic">Renyah di Luar</span> &amp; <span class="text-caramel">Lumer di Dalam</span>.
+          </h1>
+
+          <p class="text-base sm:text-lg text-cocoa leading-relaxed max-w-2xl mx-auto lg:mx-0">
+            Dipanggang segar setiap pesanan dari dapur <span id="heroOriginText" class="font-semibold text-espresso">Sampang, Madura</span> menggunakan mentega wangi dan cokelat pilihan. Dikemas rapat dengan <span class="font-semibold text-espresso">sealed food-grade packaging</span> agar tekstur chewy-nya tetap terjaga hingga sampai di rumah Anda.
+          </p>
+
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 pt-1">
+            <a href="#menu" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-2xl bg-amberwarm hover:bg-caramel text-white font-bold text-base shadow-glow transition-all active:scale-95">
+              <span>Lihat Varian Cookies</span>
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14" /><path d="m12 5 7 7-7 7" />
+              </svg>
+            </a>
+            <a href="#cara-pesan" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-4 rounded-2xl bg-white hover:bg-sand text-espresso font-semibold text-base border border-borderwarm shadow-card transition-all">
+              <svg class="w-5 h-5 text-amberwarm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10" /><path d="M12 16v-4" /><path d="M12 8h.01" />
+              </svg>
+              <span>Cara Pesan</span>
+            </a>
+          </div>
+
+          <!-- Shipping & Quality Badges -->
+          <div class="pt-3 flex flex-wrap items-center justify-center lg:justify-start gap-5 text-xs sm:text-sm text-cocoa font-medium">
+            <div class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-sage shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" /><path d="m9 11 3 3L22 4" />
+              </svg>
+              <span>100% Bahan Premium &amp; Halal</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-amberwarm shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2" /><path d="M15 18H9" /><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14" /><circle cx="17" cy="18" r="2" /><circle cx="7" cy="18" r="2" />
+              </svg>
+              <span>Kirim Lokal Sampang &amp; Seluruh Indonesia</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Visual Highlight Card -->
+        <div class="lg:col-span-5">
+          <div class="relative bg-white rounded-3xl p-6 sm:p-8 shadow-soft border border-borderwarm animate-float">
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-100 text-caramel text-xs font-bold">
+                Artisan Cookie Batch
+              </span>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 text-sage border border-emerald-200 text-xs font-bold">
+                Kirim Se-Indonesia
+              </span>
+            </div>
+
+            <!-- Custom Inline SVG Artisan Cookies Platter -->
+            <div class="relative rounded-2xl bg-gradient-to-br from-amber-50 via-orange-50/70 to-sand p-5 flex items-center justify-center overflow-hidden border border-borderwarm">
+              <svg viewBox="0 0 360 235" class="w-full h-auto max-h-[235px]" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="180" cy="122" r="95" fill="#FDE68A" fill-opacity="0.55" />
+                <circle cx="180" cy="122" r="68" fill="#FCD34D" fill-opacity="0.45" />
+
+                <!-- Red Velvet Cream Cheese Cookie Left -->
+                <g transform="translate(28, 62)">
+                  <circle cx="48" cy="48" r="44" fill="#991B1B" stroke="#7F1D1D" stroke-width="2.5" />
+                  <circle cx="48" cy="48" r="38" fill="#B91C1C" />
+                  <circle cx="34" cy="34" r="5.5" fill="#FFFBEB" />
+                  <circle cx="62" cy="36" r="6" fill="#FFFBEB" />
+                  <circle cx="48" cy="50" r="9" fill="#FEF3C7" stroke="#FDE68A" stroke-width="1.5" />
+                  <circle cx="32" cy="62" r="5" fill="#FFFBEB" />
+                  <circle cx="63" cy="61" r="5.5" fill="#FFFBEB" />
+                </g>
+
+                <!-- Matcha White Choco Cookie Right -->
+                <g transform="translate(236, 62)">
+                  <circle cx="48" cy="48" r="44" fill="#4D7C0F" stroke="#3F6212" stroke-width="2.5" />
+                  <circle cx="48" cy="48" r="38" fill="#65A30D" />
+                  <ellipse cx="35" cy="35" rx="6" ry="4.5" transform="rotate(-15 35 35)" fill="#FFFBEB" />
+                  <ellipse cx="62" cy="37" rx="6.5" ry="5" transform="rotate(20 62 37)" fill="#FEF3C7" />
+                  <ellipse cx="48" cy="52" rx="7" ry="5" fill="#FFFBEB" />
+                  <ellipse cx="34" cy="64" rx="5.5" ry="4" fill="#FEF3C7" />
+                  <ellipse cx="62" cy="63" rx="6" ry="4.5" fill="#FFFBEB" />
+                </g>
+
+                <!-- Center Classic Belgian Choco Chip Cookie -->
+                <g transform="translate(105, 70)">
+                  <circle cx="75" cy="75" r="66" fill="#C27838" stroke="#9A5B25" stroke-width="3" />
+                  <circle cx="75" cy="75" r="58" fill="#D48846" />
+                  <ellipse cx="52" cy="52" rx="9" ry="7" transform="rotate(-15 52 52)" fill="#2C1810" />
+                  <ellipse cx="95" cy="48" rx="10" ry="7" transform="rotate(20 95 48)" fill="#2C1810" />
+                  <ellipse cx="75" cy="76" rx="11" ry="8" fill="#1F100A" />
+                  <ellipse cx="48" cy="94" rx="8" ry="6" transform="rotate(10 48 94)" fill="#2C1810" />
+                  <ellipse cx="100" cy="92" rx="9" ry="7" transform="rotate(-25 100 92)" fill="#2C1810" />
+                  <ellipse cx="74" cy="110" rx="7" ry="5" fill="#2C1810" />
+                </g>
+              </svg>
+            </div>
+
+            <div class="mt-5 flex items-center justify-between gap-4">
+              <div>
+                <p class="text-xs font-bold uppercase tracking-wider text-amberwarm">100% Artisan Cookies</p>
+                <h3 class="font-display font-bold text-lg text-espresso">Soft Cookies, Toples &amp; Hampers</h3>
+                <p class="text-xs text-cocoa">Dipanggang fresh setiap hari kerja</p>
+              </div>
+              <a href="#menu" class="shrink-0 w-11 h-11 rounded-2xl bg-sand hover:bg-amberwarm text-espresso hover:text-white flex items-center justify-center transition-colors" aria-label="Ke Katalog">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M5 12h14" /><path d="m12 5 7 7-7 7" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== INTERACTIVE COOKIES CATALOG ==================== -->
+  <section id="menu" class="py-16 sm:py-20 bg-sand/70 border-y border-borderwarm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-xs font-bold uppercase tracking-widest text-amberwarm">Katalog Cookies</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-espresso mt-2">Pilihan Varian Cookies Dapur Sunrise</h2>
+        <p class="text-sm sm:text-base text-cocoa mt-3">
+          Klik foto atau nama varian untuk melihat detail berat &amp; ketahanan simpan, atau tekan <span class="font-semibold text-espresso">+ Tambah</span> untuk memesan.
+        </p>
+      </div>
+
+      <!-- Category Filter Tabs (4 Cookie Categories) & Search -->
+      <div class="flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4 mb-10">
+        <div id="categoryTabs" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1 md:pb-0">
+          <button type="button" onclick="setCategory('Semua Varian')" data-cat="Semua Varian" class="cat-btn shrink-0 px-4 py-2.5 rounded-xl text-sm font-bold bg-espresso text-white shadow-sm transition-all">
+            Semua Varian
+          </button>
+          <button type="button" onclick="setCategory('Soft & Chewy Cookies')" data-cat="Soft & Chewy Cookies" class="cat-btn shrink-0 px-4 py-2.5 rounded-xl text-sm font-semibold bg-white text-cocoa hover:text-espresso border border-borderwarm transition-all">
+            Soft &amp; Chewy Cookies
+          </button>
+          <button type="button" onclick="setCategory('Kue Kering & Toples')" data-cat="Kue Kering & Toples" class="cat-btn shrink-0 px-4 py-2.5 rounded-xl text-sm font-semibold bg-white text-cocoa hover:text-espresso border border-borderwarm transition-all">
+            Kue Kering &amp; Toples
+          </button>
+          <button type="button" onclick="setCategory('Hampers & Bundling')" data-cat="Hampers & Bundling" class="cat-btn shrink-0 px-4 py-2.5 rounded-xl text-sm font-semibold bg-white text-cocoa hover:text-espresso border border-borderwarm transition-all">
+            Hampers &amp; Bundling
+          </button>
+        </div>
+
+        <div class="relative w-full md:w-72">
+          <svg class="w-4 h-4 text-cocoa absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8" /><path d="m21 21-4.3-4.3" />
+          </svg>
+          <input
+            type="text"
+            id="catalogSearchInput"
+            oninput="syncSearchInputs(this.value)"
+            placeholder="Cari rasa cookies..."
+            class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-white border border-borderwarm text-sm text-espresso placeholder:text-cocoa/60 focus:outline-none focus:ring-2 focus:ring-amberwarm"
+          />
+        </div>
+      </div>
+
+      <!-- Product Grid -->
+      <div id="menuGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
+        <!-- Rendered dynamically by JS -->
+      </div>
+
+      <!-- Empty Search State -->
+      <div id="emptyMenuState" class="hidden text-center py-14 px-4 bg-white rounded-3xl border border-borderwarm">
+        <div class="w-14 h-14 rounded-2xl bg-sand text-amberwarm flex items-center justify-center mx-auto mb-3">
+          <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2a10 10 0 1 0 10 10 4 4 0 0 1-5-5 4 4 0 0 1-5-5" /><path d="M8.5 8.5v.01" /><path d="M16 15.5v.01" /><path d="M12 12v.01" />
+          </svg>
+        </div>
+        <h3 class="font-display font-bold text-xl text-espresso">Varian cookies tidak ditemukan</h3>
+        <p class="text-sm text-cocoa mt-1">Coba kata kunci lain atau tampilkan kembali seluruh varian menu.</p>
+        <button type="button" onclick="resetFilters()" class="mt-4 px-5 py-2.5 rounded-xl bg-amberwarm hover:bg-caramel text-white text-sm font-bold transition-colors">
+          Tampilkan Semua Varian
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== 4-STEP ORDERING GUIDE ==================== -->
+  <section id="cara-pesan" class="py-16 sm:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-espresso text-cream rounded-3xl p-8 sm:p-12 shadow-soft">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+          <span class="text-xs font-bold uppercase tracking-widest text-amber-300">Mudah &amp; Praktis</span>
+          <h2 class="font-display text-2xl sm:text-4xl font-bold mt-2">4 Langkah Pemesanan Cookies</h2>
+          <p class="text-sm text-amber-100/80 mt-2">Pilih cookies favoritmu, bayar via QRIS atau transfer bank, lalu konfirmasi langsung ke WhatsApp admin.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="bg-white/10 border border-white/15 rounded-2xl p-5">
+            <span class="w-9 h-9 rounded-xl bg-amber-400 text-espresso font-bold text-sm flex items-center justify-center mb-3.5">1</span>
+            <h4 class="font-bold text-base mb-1.5">Pilih Varian Cookies</h4>
+            <p class="text-xs text-amber-100/80 leading-relaxed">Tambahkan soft cookies, kue kering toples, atau hampers box ke keranjang dan atur jumlahnya.</p>
+          </div>
+          <div class="bg-white/10 border border-white/15 rounded-2xl p-5">
+            <span class="w-9 h-9 rounded-xl bg-amber-400 text-espresso font-bold text-sm flex items-center justify-center mb-3.5">2</span>
+            <h4 class="font-bold text-base mb-1.5">Isi Data &amp; Alamat</h4>
+            <p class="text-xs text-amber-100/80 leading-relaxed">Masukkan nama penerima, nomor WhatsApp aktif, wilayah kirim, dan alamat lengkap tujuan.</p>
+          </div>
+          <div class="bg-white/10 border border-white/15 rounded-2xl p-5">
+            <span class="w-9 h-9 rounded-xl bg-amber-400 text-espresso font-bold text-sm flex items-center justify-center mb-3.5">3</span>
+            <h4 class="font-bold text-base mb-1.5">Pilih Metode Bayar</h4>
+            <p class="text-xs text-amber-100/80 leading-relaxed">Scan kode QRIS langsung di layar, salin nomor rekening bank, atau pilih COD lokal Sampang Kota.</p>
+          </div>
+          <div class="bg-white/10 border border-white/15 rounded-2xl p-5">
+            <span class="w-9 h-9 rounded-xl bg-amber-400 text-espresso font-bold text-sm flex items-center justify-center mb-3.5">4</span>
+            <h4 class="font-bold text-base mb-1.5">Kirim ke WhatsApp</h4>
+            <p class="text-xs text-amber-100/80 leading-relaxed">Tekan tombol kirim WhatsApp otomatis dan lampirkan bukti pembayaran agar pesanan dipanggang.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CLEAN FOOTER WITH DISGUISED 5X TAP ==================== -->
+  <footer class="bg-sand/60 border-t border-borderwarm py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-start pb-8 border-b border-borderwarm">
+        
+        <div class="space-y-3">
+          <div class="flex items-center gap-2.5">
+            <div class="w-9 h-9 rounded-xl bg-amberwarm text-white flex items-center justify-center">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2a10 10 0 1 0 10 10 4 4 0 0 1-5-5 4 4 0 0 1-5-5" /><path d="M8.5 8.5v.01" /><path d="M16 15.5v.01" /><path d="M12 12v.01" />
+              </svg>
+            </div>
+            <span id="footerBrandName" class="font-display font-bold text-xl text-espresso">Sunrise Dessert</span>
+          </div>
+          <p class="text-sm text-cocoa leading-relaxed">
+            Spesialis Homemade Soft &amp; Chewy Cookies, Kue Kering Toples &amp; Gift Hampers dari <span id="footerOriginText" class="font-semibold text-espresso">Sampang, Madura</span>. Dikirim fresh ke seluruh Indonesia.
+          </p>
+        </div>
+
+        <div class="space-y-2.5">
+          <h4 class="font-bold text-sm uppercase tracking-wider text-espresso">Jam Operasional &amp; Kontak</h4>
+          <ul class="text-sm text-cocoa space-y-1.5">
+            <li>Senin – Sabtu: 08.00 – 20.00 WIB</li>
+            <li>Minggu: Open Pre-Order (Kirim Senin)</li>
+            <li>WhatsApp: <span id="footerWaDisplay" class="font-semibold text-espresso">+62 812-3456-7890</span></li>
+          </ul>
+        </div>
+
+        <div class="space-y-3">
+          <h4 class="font-bold text-sm uppercase tracking-wider text-espresso">Metode Pembayaran</h4>
+          <div id="footerPaymentBadges" class="flex flex-wrap gap-2">
+            <!-- Dynamically rendered -->
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Disguised 5x Tap Trigger on Copyright Text -->
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-cocoa">
+        <p id="secretFooterCopyright" class="select-none cursor-default">
+          © 2026 <span id="footerCopyrightBrand">Sunrise Dessert</span> — <span id="footerCopyrightOrigin">Sampang, Madura</span>. All rights reserved.
+        </p>
+        <p>Freshly Baked with Love • Sealed Food-Grade Packaging</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== PRODUCT DETAIL LIGHTBOX MODAL ==================== -->
+  <div id="productDetailModal" onclick="if(event.target===this) closeProductDetail()" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-espresso/65 backdrop-blur-xs">
+    <div class="bg-cream w-full max-w-2xl rounded-3xl shadow-2xl border border-borderwarm overflow-hidden flex flex-col max-h-[92vh]">
+      <div class="relative bg-gradient-to-br from-amber-50 to-sand border-b border-borderwarm">
+        <button type="button" onclick="closeProductDetail()" aria-label="Tutup" class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-white/95 hover:bg-white text-espresso shadow-md flex items-center justify-center transition-transform hover:scale-105">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 6 6 18" /><path d="m6 6 12 12" />
+          </svg>
+        </button>
+        <div id="detailMediaContainer" class="w-full h-64 sm:h-80 flex items-center justify-center overflow-hidden">
+          <!-- Rendered dynamically -->
+        </div>
+      </div>
+
+      <div class="p-6 sm:p-7 overflow-y-auto space-y-4">
+        <div class="flex flex-wrap items-center gap-2">
+          <span id="detailCategory" class="text-xs font-bold uppercase tracking-wider text-amberwarm"></span>
+          <span id="detailBadge" class="px-2.5 py-0.5 rounded-full text-[11px] font-bold border"></span>
+          <span id="detailStockBadge" class="px-2.5 py-0.5 rounded-full text-[11px] font-bold"></span>
+        </div>
+
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <h3 id="detailName" class="font-display font-bold text-2xl text-espresso"></h3>
+          <span id="detailPrice" class="font-display font-bold text-2xl text-amberwarm shrink-0"></span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+          <div class="bg-white p-3.5 rounded-2xl border border-borderwarm">
+            <span class="text-[11px] text-cocoa block">Berat / Isi &amp; Daya Tahan Simpan</span>
+            <span id="detailShelfLife" class="text-xs sm:text-sm font-bold text-espresso"></span>
+          </div>
+          <div class="bg-white p-3.5 rounded-2xl border border-borderwarm flex items-center justify-between">
+            <span class="text-xs font-bold text-cocoa">Jumlah Pesan</span>
+            <div class="flex items-center gap-2">
+              <button type="button" onclick="changeDetailQty(-1)" class="w-8 h-8 rounded-xl bg-sand hover:bg-sandhover text-espresso font-bold flex items-center justify-center">-</button>
+              <span id="detailQtyVal" class="w-6 text-center text-sm font-bold">1</span>
+              <button type="button" onclick="changeDetailQty(1)" class="w-8 h-8 rounded-xl bg-sand hover:bg-sandhover text-espresso font-bold flex items-center justify-center">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-cocoa mb-1">Deskripsi Varian</h4>
+          <p id="detailDesc" class="text-sm text-espresso/85 leading-relaxed"></p>
+        </div>
+
+        <div class="pt-2">
+          <button type="button" id="detailAddCartBtn" class="w-full py-3.5 px-6 rounded-2xl bg-amberwarm hover:bg-caramel text-white font-bold text-sm shadow-glow flex items-center justify-center gap-2 transition-all">
+            <span>Tambah ke Keranjang</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== QRIS ZOOM LIGHTBOX MODAL ==================== -->
+  <div id="qrisZoomModal" onclick="if(event.target===this) closeQrisZoom()" class="fixed inset-0 z-[60] hidden items-center justify-center p-4 bg-espresso/75 backdrop-blur-xs">
+    <div class="bg-white w-full max-w-sm rounded-3xl p-6 shadow-2xl border border-borderwarm text-center space-y-4">
+      <div class="flex items-center justify-between">
+        <div class="text-left">
+          <span class="text-[11px] font-bold uppercase tracking-wider text-sage">Scan QRIS Pembayaran</span>
+          <h4 id="qrisZoomMerchant" class="font-display font-bold text-lg text-espresso">Sunrise Dessert</h4>
+        </div>
+        <button type="button" onclick="closeQrisZoom()" aria-label="Tutup QRIS" class="p-2 rounded-xl bg-sand hover:bg-sandhover text-espresso">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 6 6 18" /><path d="m6 6 12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="p-3 rounded-2xl bg-cream border border-borderwarm flex items-center justify-center">
+        <img id="qrisZoomImage" src="" alt="QRIS Pembayaran" class="w-full max-h-80 object-contain rounded-xl" />
+      </div>
+
+      <p class="text-xs text-cocoa">
+        Screenshot atau scan langsung kode QRIS di atas via GoPay, OVO, DANA, ShopeePay, atau Mobile Banking.
+      </p>
+
+      <a id="qrisDownloadBtn" href="#" download="QRIS-Sunrise-Dessert.jpg" class="w-full py-3 px-4 rounded-xl bg-sage hover:bg-emerald-800 text-white text-xs font-bold inline-flex items-center justify-center gap-2 shadow-sm">
+        <span>Simpan Gambar QRIS ke Perangkat</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- ==================== 4-STEP CART & CHECKOUT DRAWER ==================== -->
+  <div id="cartOverlay" onclick="toggleCart(false)" class="fixed inset-0 bg-espresso/55 backdrop-blur-xs z-50 hidden transition-opacity"></div>
+
+  <aside id="cartDrawer" class="fixed top-0 right-0 h-full w-full max-w-lg bg-cream z-50 shadow-2xl transform translate-x-full transition-transform duration-300 flex flex-col border-l border-borderwarm">
+    <!-- Drawer Header -->
+    <div class="px-5 py-4 bg-white border-b border-borderwarm flex items-center justify-between">
+      <div class="flex items-center gap-2.5">
+        <div class="w-9 h-9 rounded-xl bg-amber-100 text-amberwarm flex items-center justify-center">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" /><path d="M3 6h18" /><path d="M16 10a4 4 0 0 1-8 0" />
+          </svg>
+        </div>
+        <div>
+          <h3 class="font-display font-bold text-lg text-espresso leading-tight">Keranjang &amp; Checkout</h3>
+          <p class="text-[11px] text-cocoa">4 langkah mudah selesaikan pesanan</p>
+        </div>
+      </div>
+      <button type="button" onclick="toggleCart(false)" aria-label="Tutup Keranjang" class="p-2 rounded-xl hover:bg-sand text-cocoa hover:text-espresso transition-colors">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M18 6 6 18" /><path d="m6 6 12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- 4-Step Progress Bar -->
+    <div id="checkoutStepperBar" class="hidden px-4 py-3 bg-sand border-b border-borderwarm">
+      <div class="grid grid-cols-4 gap-1.5 text-center">
+        <button type="button" onclick="goToCheckoutStep(1)" id="stepPill1" class="flex flex-col items-center p-1.5 rounded-xl bg-espresso text-white transition-all">
+          <span class="text-[10px] font-bold">Tahap 1</span>
+          <span class="text-[11px] font-semibold truncate w-full">Pesanan</span>
+        </button>
+        <button type="button" onclick="goToCheckoutStep(2)" id="stepPill2" class="flex flex-col items-center p-1.5 rounded-xl bg-white text-cocoa border border-borderwarm transition-all">
+          <span class="text-[10px] font-bold">Tahap 2</span>
+          <span class="text-[11px] font-semibold truncate w-full">Alamat</span>
+        </button>
+        <button type="button" onclick="goToCheckoutStep(3)" id="stepPill3" class="flex flex-col items-center p-1.5 rounded-xl bg-white text-cocoa border border-borderwarm transition-all">
+          <span class="text-[10px] font-bold">Tahap 3</span>
+          <span class="text-[11px] font-semibold truncate w-full">Bayar</span>
+        </button>
+        <button type="button" onclick="goToCheckoutStep(4)" id="stepPill4" class="flex flex-col items-center p-1.5 rounded-xl bg-white text-cocoa border border-borderwarm transition-all">
+          <span class="text-[10px] font-bold">Tahap 4</span>
+          <span class="text-[11px] font-semibold truncate w-full">WhatsApp</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Drawer Scrollable Body -->
+    <div id="drawerScrollBody" class="flex-1 overflow-y-auto p-5 space-y-5">
+      
+      <!-- Empty Cart State -->
+      <div id="emptyCartBox" class="hidden text-center py-12 px-4 bg-white rounded-3xl border border-borderwarm">
+        <div class="w-14 h-14 rounded-2xl bg-sand text-amberwarm flex items-center justify-center mx-auto mb-3">
+          <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2a10 10 0 1 0 10 10 4 4 0 0 1-5-5 4 4 0 0 1-5-5" /><path d="M8.5 8.5v.01" /><path d="M16 15.5v.01" /><path d="M12 12v.01" />
+          </svg>
+        </div>
+        <h4 class="font-display font-bold text-lg text-espresso">Keranjang Masih Kosong</h4>
+        <p class="text-xs text-cocoa mt-1 max-w-xs mx-auto">Yuk pilih varian homemade cookies, kue kering toples, atau hampers box favoritmu!</p>
+        <button type="button" onclick="toggleCart(false)" class="mt-4 px-5 py-2.5 rounded-xl bg-amberwarm hover:bg-caramel text-white text-xs font-bold transition-colors">
+          Lihat Katalog Cookies
+        </button>
+      </div>
+
+      <!-- STEP 1: CEK PESANAN -->
+      <div id="checkoutStep1" class="hidden space-y-4">
+        <div class="flex items-center justify-between">
+          <h4 class="font-display font-bold text-base text-espresso flex items-center gap-2">
+            <span class="w-6 h-6 rounded-lg bg-amberwarm text-white text-xs font-bold flex items-center justify-center">1</span>
+            <span>Cek Pesanan</span>
+          </h4>
+          <button type="button" onclick="toggleCart(false)" class="text-xs font-bold text-amberwarm hover:underline">+ Tambah Cookies</button>
+        </div>
+
+        <div id="cartItemsContainer" class="space-y-3">
+          <!-- Rendered dynamically -->
+        </div>
+
+        <div class="bg-white p-4 rounded-2xl border border-borderwarm space-y-1.5">
+          <div class="flex items-center justify-between text-sm">
+            <span class="text-cocoa font-medium">Subtotal Produk</span>
+            <span id="step1Subtotal" class="font-display font-bold text-lg text-espresso">Rp 0</span>
+          </div>
+          <p class="text-[11px] text-cocoa">*Ongkos kirim dikonfirmasi admin sesuai berat paket &amp; kota tujuan.</p>
+        </div>
+
+        <button type="button" onclick="goToCheckoutStep(2)" class="w-full py-3.5 px-5 rounded-2xl bg-amberwarm hover:bg-caramel text-white font-bold text-sm shadow-glow flex items-center justify-center gap-2 transition-all">
+          <span>Lanjut: Data &amp; Alamat Penerima</span>
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14" /><path d="m12 5 7 7-7 7" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- STEP 2: DATA & ALAMAT PENERIMA -->
+      <div id="checkoutStep2" class="hidden space-y-4">
+        <div class="flex items-center justify-between">
+          <h4 class="font-display font-bold text-base text-espresso flex items-center gap-2">
+            <span class="w-6 h-6 rounded-lg bg-amberwarm text-white text-xs font-bold flex items-center justify-center">2</span>
+            <span>Data &amp; Alamat Penerima</span>
+          </h4>
+          <button type="button" onclick="goToCheckoutStep(1)" class="text-xs font-bold text-cocoa hover:text-espresso">← Kembali</button>
+        </div>
+
+        <div class="bg-white p-4 sm:p-5 rounded-2xl border border-borderwarm space-y-3.5">
+          <div>
+            <label class="block text-xs font-bold text-espresso mb-1">Nama Lengkap *</label>
+            <input type="text" id="custName" placeholder="Contoh: Siti Aminah" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-borderwarm text-sm focus:outline-none focus:ring-2 focus:ring-amberwarm" />
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold text-espresso mb-1">Nomor WhatsApp Aktif *</label>
+            <input type="tel" id="custPhone" placeholder="Contoh: 081234567890" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-borderwarm text-sm focus:outline-none focus:ring-2 focus:ring-amberwarm" />
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold text-espresso mb-1">Wilayah Pengiriman *</label>
+            <select id="custArea" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-borderwarm text-sm focus:outline-none focus:ring-2 focus:ring-amberwarm">
+              <option value="Lokal Sampang / Madura">Lokal Sampang / Madura</option>
+              <option value="Jawa Timur">Jawa Timur</option>
+              <option value="Luar Jatim / Antar-Pulau">Luar Jatim / Antar-Pulau</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold text-espresso mb-1">Alamat Lengkap &amp; Patokan *</label>
+            <textarea id="custAddress" rows="3" placeholder="Contoh: Jl. Trunojoyo No. 12 (Depan Masjid), Kel. Rongtengah, Kec. Sampang, Kab. Sampang" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-borderwarm text-sm focus:outline-none focus:ring-2 focus:ring-amberwarm"></textarea>
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold text-espresso mb-1">Catatan Pesanan (Opsional)</label>
+            <input type="text" id="custNotes" placeholder="Contoh: Tambah kartu ucapan / kirim sore hari" class="w-full px-3.5 py-2 rounded-xl bg-cream border border-borderwarm text-sm focus:outline-none focus:ring-2 focus:ring-amberwarm" />
+          </div>
+        </div>
+
+        <button type="button" onclick="validateStep2AndProceed()" class="w-full py-3.5 px-5 rounded-2xl bg-amberwarm hover:bg-caramel text-white font-bold text-sm shadow-glow flex items-center justify-center gap-2 transition-all">
+          <span>Lanjut: Metode Pembayaran</span>
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14" /><path d="m12 5 7 7-7 7" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- STEP 3: METODE PEMBAYARAN -->
+      <div id="checkoutStep3" class="hidden space-y-4">
+        <div class="flex items-center justify-between">
+          <h4 class="font-display font-bold text-base text-espresso flex items-center gap-2">
+            <span class="w-6 h-6 rounded-lg bg-amberwarm text-white text-xs font-bold flex items-center justify-center">3</span>
+            <span>Metode Pembayaran</span>
+          </h4>
+          <button type="button" onclick="goToCheckoutStep(2)" class="text-xs font-bold text-cocoa hover:text-espresso">← Kembali</button>
+        </div>
+
+        <div id="paymentMethodsContainer" class="space-y-3">
+          <!-- Rendered dynamically -->
+        </div>
+
+        <button type="button" onclick="prepareStep4Summary()" class="w-full py-3.5 px-5 rounded-2xl bg-amberwarm hover:bg-caramel text-white font-bold text-sm shadow-glow flex items-center justify-center gap-2 transition-all">
+          <span>Lanjut: Kirim ke WhatsApp Admin</span>
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14" /><path d="m12 5 7 7-7 7" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- STEP 4: KIRIM KE WHATSAPP ADMIN -->
+      <div id="checkoutStep4" class="hidden space-y-4">
+        <div class="flex items-center justify-between">
+          <h4 class="font-display font-bold text-base text-espresso flex items-center gap-2">
+            <span class="w-6 h-6 rounded-lg bg-sage text-white text-xs font-bold flex items-center justify-center">4</span>
+            <span>Kirim ke WhatsApp Admin</span>
+          </h4>
+          <button type="button" onclick="goToCheckoutStep(3)" class="text-xs font-bold text-cocoa hover:text-espresso">← Ubah Bayar</button>
+        </div>
+
+        <div class="rounded-2xl bg-emerald-50/90 border border-emerald-200 p-4 space-y-3">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-bold text-sage">Ringkasan Pesanan Siap Kirim</span>
+            <button type="button" onclick="copyOrderText()" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-white hover:bg-emerald-100 text-sage border border-emerald-300 text-xs font-bold transition-colors">
+              <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect width="14" height="14" x="8" y="8" rx="2" ry="2" /><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+              </svg>
+              <span>Salin Format Pesanan</span>
+            </button>
+          </div>
+
+          <pre id="waPreviewText" class="text-xs text-espresso whitespace-pre-wrap font-sans bg-white p-3.5 rounded-xl border border-emerald-200/80 max-h-60 overflow-y-auto leading-relaxed"></pre>
+
+          <div class="bg-amber-50 border border-amber-300/70 rounded-xl p-3 text-[11px] text-espresso leading-relaxed">
+            Setelah WhatsApp terbuka, tekan <strong>Kirim</strong> lalu jangan lupa <strong>lampirkan foto bukti transfer / QRIS</strong> agar pesanan segera dipanggang!
+          </div>
+
+          <a id="waDirectLink" href="#" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 py-3.5 px-4 rounded-2xl bg-sage hover:bg-emerald-800 text-white font-bold text-sm shadow-md transition-all">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m22 2-7 20-4-9-9-4Z" /><path d="M22 2 11 13" />
+            </svg>
+            <span>Kirim Pesanan via WhatsApp</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </aside>
+
+  <!-- ==================== PIN VERIFICATION MODAL ==================== -->
+  <div id="pinVerifyModal" onclick="if(event.target===this) closePinModal()" class="fixed inset-0 z-[65] hidden items-center justify-center p-4 bg-espresso/70 backdrop-blur-xs">
+    <div class="bg-cream w-full max-w-sm rounded-3xl p-6 sm:p-7 shadow-2xl border border-borderwarm text-center space-y-4">
+      <div class="flex justify-end">
+        <button type="button" onclick="closePinModal()" aria-label="Tutup PIN" class="p-1.5 rounded-xl hover:bg-sand text-cocoa">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 6 6 18" /><path d="m6 6 12 12" />
+          </svg>
+        </button>
+      </div>
+      <div class="w-14 h-14 rounded-2xl bg-amber-100 text-amberwarm flex items-center justify-center mx-auto -mt-2">
+        <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect width="18" height="11" x="3" y="11" rx="2" ry="2" /><path d="M7 11V7a5 5 0 0 1 10 0v4" />
+        </svg>
+      </div>
+      <div>
+        <h4 class="font-display font-bold text-xl text-espresso">Verifikasi PIN Penjual</h4>
+        <p class="text-xs text-cocoa mt-1">Masukkan PIN untuk membuka panel pengelolaan katalog &amp; pembayaran.</p>
+      </div>
+      <div class="space-y-3 pt-1">
+        <input type="password" id="pinVerifyInput" maxlength="8" placeholder="••••" onkeydown="if(event.key==='Enter') verifySellerPin()" class="w-full px-4 py-3 rounded-xl bg-white border border-borderwarm text-center font-bold tracking-[0.35em] text-lg focus:outline-none focus:ring-2 focus:ring-amberwarm" />
+        <button type="button" onclick="verifySellerPin()" class="w-full py-3 rounded-xl bg-amberwarm hover:bg-caramel text-white text-sm font-bold shadow-sm transition-colors">
+          Buka Panel Penjual
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== DISGUISED SELLER PANEL MODAL (3 TABS) ==================== -->
+  <div id="storeModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-espresso/65 backdrop-blur-xs">
+    <div class="bg-cream w-full max-w-3xl rounded-3xl shadow-2xl border border-borderwarm overflow-hidden flex flex-col max-h-[92vh]">
+      
+      <!-- Modal Header -->
+      <div class="px-6 py-4 bg-white border-b border-borderwarm flex items-center justify-between">
+        <div>
+          <h3 class="font-display font-bold text-lg text-espresso">Panel Pengelolaan Toko</h3>
+          <p class="text-xs text-cocoa">Kelola menu cookies, foto, QRIS, rekening bank &amp; simpan permanen</p>
+        </div>
+        <button type="button" onclick="closeStoreModal()" aria-label="Tutup Panel" class="p-2 rounded-xl hover:bg-sand text-cocoa hover:text-espresso">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 6 6 18" /><path d="m6 6 12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- 3 Seller Tabs -->
+      <div class="px-6 pt-2 bg-white border-b border-borderwarm flex items-center gap-2 overflow-x-auto no-scrollbar">
+        <button type="button" onclick="switchSellerTab('products')" id="sellerTabBtn_products" class="px-4 py-2.5 text-xs sm:text-sm font-bold border-b-2 border-amberwarm text-espresso whitespace-nowrap">
+          1. Menu &amp; Foto Cookies
+        </button>
+        <button type="button" onclick="switchSellerTab('payments')" id="sellerTabBtn_payments" class="px-4 py-2.5 text-xs sm:text-sm font-semibold border-b-2 border-transparent text-cocoa hover:text-espresso whitespace-nowrap">
+          2. Pembayaran (QRIS &amp; Bank)
+        </button>
+        <button type="button" onclick="switchSellerTab('settings')" id="sellerTabBtn_settings" class="px-4 py-2.5 text-xs sm:text-sm font-semibold border-b-2 border-transparent text-cocoa hover:text-espresso whitespace-nowrap">
+          3. Info Toko, PIN &amp; Permanenkan Web
+        </button>
+      </div>
+
+      <!-- Scrollable Tab Panels -->
+      <div class="p-6 overflow-y-auto space-y-6 flex-1">
+        
+        <!-- ==================== TAB 1: MENU & FOTO COOKIES ==================== -->
+        <div id="sellerTabPanel_products" class="space-y-6">
+          <div id="productFormCard" class="bg-white p-5 rounded-2xl border border-borderwarm space-y-4">
+            <div class="flex items-center justify-between">
+              <h4 id="productFormTitle" class="font-bold text-sm text-espresso">Tambah Varian Cookies Baru</h4>
+              <button type="button" id="cancelEditBtn" onclick="resetProductForm()" class="hidden text-xs font-bold text-cocoa hover:text-espresso underline">
+                Batal Edit
+              </button>
+            </div>
+
+            <input type="hidden" id="editProdId" value="" />
+
+            <!-- Photo Upload & Canvas Compression -->
+            <div class="grid grid-cols-1 sm:grid-cols-12 gap-4 p-4 rounded-2xl bg-cream border border-borderwarm items-center">
+              <div class="sm:col-span-4">
+                <div id="formPhotoPreviewBox" class="w-full h-32 rounded-xl bg-sand border border-dashed border-amber-900/25 flex flex-col items-center justify-center overflow-hidden p-2 text-center">
+                  <span class="text-[11px] font-semibold text-cocoa">Ilustrasi SVG Default Aktif</span>
+                </div>
+              </div>
+              <div class="sm:col-span-8 space-y-2.5">
+                <div class="flex flex-wrap items-center gap-2">
+                  <label class="cursor-pointer inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-amberwarm hover:bg-caramel text-white text-xs font-bold shadow-xs transition-colors">
+                    <span>Unggah Foto (Galeri HP/Laptop)</span>
+                    <input type="file" id="prodPhotoFile" accept="image/*" onchange="handlePhotoFileUpload(event)" class="hidden" />
+                  </label>
+                  <button type="button" id="removePhotoBtn" onclick="clearFormPhoto()" class="hidden inline-flex items-center gap-1 px-3 py-2 rounded-xl bg-red-50 hover:bg-red-100 text-red-700 text-xs font-bold transition-colors">
+                    <span>Hapus Foto</span>
+                  </button>
+                </div>
+                <input type="url" id="prodPhotoUrl" oninput="handlePhotoUrlInput(this.value)" placeholder="Atau tempel URL foto gambar (https://...)" class="w-full px-3 py-2 rounded-xl bg-white border border-borderwarm text-xs focus:outline-none focus:ring-2 focus:ring-amberwarm" />
+                <p class="text-[11px] text-cocoa">Foto otomatis dikompresi (maks. lebar 700px, JPEG 0.78) agar ringan dibuka pembeli.</p>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label class="block text-xs font-bold text-espresso mb-1">Nama Varian Cookies *</label>
+                <input type="text" id="prodName" placeholder="Contoh: Classic Belgian Choco Chip" class="w-full px-3.5 py-2 rounded-xl bg-cream border border-borderwarm text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-espresso mb-1">Kategori Cookies *</label>
+                <select id="prodCat" class="w-full px-3.5 py-2 rounded-xl bg-cream border border-borderwarm text-sm">
+                  <option value="Soft & Chewy Cookies">Soft &amp; Chewy Cookies</option>
+                  <option value="Kue Kering & Toples">Kue Kering &amp; Toples</option>
+                  <option value="Hampers & Bundling">Hampers &amp; Bundling</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-espresso mb-1">Harga (Rp) *</label>
+                <input type="number" id="prodPrice" placeholder="20000" class="w-full px-3.5 py-2 rounded-xl bg-cream border border-borderwarm text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-espresso mb-1">Berat / Isi Kemasan *</label>
+                <input type="text" id="prodShelfLife" placeholder="Contoh: ±85g/pc • Tahan 14 hari suhu ruang" class="w-full px-3.5 py-2 rounded-xl bg-cream border border-borderwarm text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-espresso mb-1">Label Badge</label>
+                <select id="prodBadge" class="w-full px-3 py-2 rounded-xl bg-cream border border-borderwarm text-sm">
+                  <option value="Best Seller">Best Seller</option>
+                  <option value="Fresh Batch">Fresh Batch</option>
+                  <option value="Favorit Luar Kota">Favorit Luar Kota</option>
+                  <option value="Limited Edition">Limited Edition</option>
+                  <option value="Pre-Order">Pre-Order</option>
+                  <option value="">Tanpa Badge</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-espresso mb-1">Status Stok</label>
+                <select id="prodStock" class="w-full px-3 py-2 rounded-xl bg-cream border border-borderwarm text-sm">
+                  <option value="available">Stok Tersedia</option>
+                  <option value="soldout">Stok Habis</option>
+                </select>
+              </div>
+              <div class="sm:col-span-2">
+                <label class="block text-xs font-bold text-espresso mb-1">Deskripsi Varian *</label>
+                <textarea id="prodDesc" rows="2" placeholder="Jelaskan rasa, tekstur chewy/renyah, jenis cokelat, dan kemasan..." class="w-full px-3.5 py-2 rounded-xl bg-cream border border-borderwarm text-sm"></textarea>
+              </div>
+            </div>
+
+            <div class="flex justify-end">
+              <button type="button" onclick="saveProductForm()" id="saveProdBtn" class="px-5 py-2.5 rounded-xl bg-amberwarm hover:bg-caramel text-white text-xs font-bold shadow-sm transition-colors">
+                + Simpan Produk
+              </button>
+            </div>
+          </div>
+
+          <!-- Product List -->
+          <div class="bg-white p-5 rounded-2xl border border-borderwarm space-y-3">
+            <div class="flex items-center justify-between">
+              <h4 class="font-bold text-sm text-espresso">Daftar Menu Cookies (<span id="ownerProdCount">0</span> Item)</h4>
+              <span class="text-[11px] text-cocoa">Klik Edit untuk ubah foto, harga, atau stok</span>
+            </div>
+            <div id="ownerMenuList" class="divide-y divide-borderwarm max-h-72 overflow-y-auto pr-1">
+              <!-- Rendered dynamically -->
+            </div>
+          </div>
+        </div>
+
+        <!-- ==================== TAB 2: PEMBAYARAN (QRIS & BANK) ==================== -->
+        <div id="sellerTabPanel_payments" class="hidden space-y-6">
+          
+          <!-- QRIS Config -->
+          <div class="bg-white p-5 rounded-2xl border border-borderwarm space-y-4">
+            <div class="flex items-center justify-between">
+              <div>
+                <h4 class="font-bold text-sm text-espresso">Pembayaran QRIS</h4>
+                <p class="text-[11px] text-cocoa">Aktifkan dan unggah gambar kode QRIS toko</p>
+              </div>
+              <label class="inline-flex items-center gap-2 cursor-pointer">
+                <input type="checkbox" id="qrisEnabledToggle" onchange="togglePaymentFlag('qrisEnabled', this.checked)" class="w-4 h-4 accent-amber-600 rounded" />
+                <span class="text-xs font-bold text-espresso">Aktifkan QRIS</span>
+              </label>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-12 gap-4 p-4 rounded-2xl bg-cream border border-borderwarm items-center">
+              <div class="sm:col-span-4">
+                <div id="sellerQrisPreviewBox" class="w-full h-36 rounded-xl bg-white border border-dashed border-amber-900/25 flex flex-col items-center justify-center overflow-hidden p-2 text-center">
+                  <span class="text-[11px] font-semibold text-cocoa">Belum ada gambar QRIS</span>
+                </div>
+              </div>
+              <div class="sm:col-span-8 space-y-3">
+                <div>
+                  <label class="block text-xs font-bold text-espresso mb-1">Nama Merchant QRIS</label>
+                  <input type="text" id="qrisMerchantInput" placeholder="Sunrise Dessert" class="w-full px-3.5 py-2 rounded-xl bg-white border border-borderwarm text-sm" />
+                </div>
+                <div class="flex flex-wrap items-center gap-2">
+                  <label class="cursor-pointer inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-sage hover:bg-emerald-800 text-white text-xs font-bold shadow-xs transition-colors">
+                    <span>Unggah Gambar QRIS</span>
+                    <input type="file" id="qrisFileInput" accept="image/*" onchange="handleQrisUpload(event)" class="hidden" />
+                  </label>
+                  <button type="button" id="deleteQrisBtn" onclick="removeQrisImage()" class="hidden inline-flex items-center gap-1 px-3 py-2 rounded-xl bg-red-50 hover:bg-red-100 text-red-700 text-xs font-bold">
+                    <span>Hapus QRIS</span>
+                  </button>
+                  <button type="button" onclick="saveQrisSettings()" class="inline-flex items-center gap-1 px-3.5 py-2 rounded-xl bg-espresso hover:bg-[#3D2318] text-white text-xs font-bold">
+                    <span>Simpan Merchant</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bank / E-Wallet Config -->
+          <div class="bg-white p-5 rounded-2xl border border-borderwarm space-y-4">
+            <div class="flex items-center justify-between">
+              <div>
+                <h4 class="font-bold text-sm text-espresso">Rekening Bank / E-Wallet</h4>
+                <p class="text-[11px] text-cocoa">Tambahkan daftar rekening tujuan transfer pembeli</p>
+              </div>
+              <label class="inline-flex items-center gap-2 cursor-pointer">
+                <input type="checkbox" id="bankEnabledToggle" onchange="togglePaymentFlag('bankEnabled', this.checked)" class="w-4 h-4 accent-amber-600 rounded" />
+                <span class="text-xs font-bold text-espresso">Aktif</span>
+              </label>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 p-3.5 rounded-2xl bg-cream border border-borderwarm">
+              <div>
+                <label class="block text-[11px] font-bold text-espresso mb-1">Nama Bank / E-Wallet *</label>
+                <input type="text" id="newBankName" placeholder="BCA / BRI / blu / DANA" class="w-full px-3 py-2 rounded-xl bg-white border border-borderwarm text-xs" />
+              </div>
+              <div>
+                <label class="block text-[11px] font-bold text-espresso mb-1">Nomor Rekening *</label>
+                <input type="text" id="newBankNumber" placeholder="1234567890" class="w-full px-3 py-2 rounded-xl bg-white border border-borderwarm text-xs" />
+              </div>
+              <div>
+                <label class="block text-[11px] font-bold text-espresso mb-1">Atas Nama *</label>
+                <div class="flex gap-1.5">
+                  <input type="text" id="newBankHolder" placeholder="Nama Pemilik" class="w-full px-3 py-2 rounded-xl bg-white border border-borderwarm text-xs" />
+                  <button type="button" onclick="addBankAccount()" class="shrink-0 px-3 py-2 rounded-xl bg-amberwarm hover:bg-caramel text-white text-xs font-bold">
+                    + Tambah
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div id="sellerBankList" class="divide-y divide-borderwarm">
+              <!-- Rendered dynamically -->
+            </div>
+          </div>
+
+          <!-- COD Toggle -->
+          <div class="bg-white p-4 rounded-2xl border border-borderwarm flex items-center justify-between gap-4">
+            <div>
+              <h4 class="font-bold text-sm text-espresso">COD Khusus Area Sampang Kota</h4>
+              <p class="text-[11px] text-cocoa">Aktifkan opsi bayar tunai saat kurir lokal tiba di Sampang Kota</p>
+            </div>
+            <label class="inline-flex items-center gap-2 cursor-pointer shrink-0">
+              <input type="checkbox" id="codEnabledToggle" onchange="togglePaymentFlag('codEnabled', this.checked)" class="w-4 h-4 accent-amber-600 rounded" />
+              <span class="text-xs font-bold text-espresso">Aktif</span>
+            </label>
+          </div>
+
+        </div>
+
+        <!-- ==================== TAB 3: INFO TOKO, PIN & PERMANENKAN WEB ==================== -->
+        <div id="sellerTabPanel_settings" class="hidden space-y-6">
+          
+          <!-- Disguised Access Info -->
+          <div class="bg-amber-50 border border-amber-400/50 rounded-2xl p-4 space-y-1 text-xs text-espresso leading-relaxed">
+            <p class="font-bold text-sm">Akses Rahasia Panel Penjual:</p>
+            <p>1. <strong>Ketuk 5x berturut-turut</strong> (dalam 2,5 detik) pada teks copyright <code class="px-1.5 py-0.5 rounded bg-white border border-borderwarm font-mono text-[11px]">© 2026 Sunrise Dessert</code> di paling bawah halaman.</p>
+            <p>2. Atau buka alamat web dengan tambahan <code class="px-1.5 py-0.5 rounded bg-white border border-borderwarm font-mono text-[11px]">?admin</code> atau <code class="px-1.5 py-0.5 rounded bg-white border border-borderwarm font-mono text-[11px]">#admin</code>.</p>
+          </div>
+
+          <!-- Store Identity & PIN -->
+          <div class="bg-white p-5 rounded-2xl border border-borderwarm space-y-4">
+            <h4 class="font-bold text-sm text-espresso">Identitas Toko &amp; PIN Penjual</h4>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+              <div>
+                <label class="block text-xs font-bold text-espresso mb-1">Nama Toko</label>
+                <input type="text" id="settingBrandName" placeholder="Sunrise Dessert" class="w-full px-3.5 py-2 rounded-xl bg-cream border border-borderwarm text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-espresso mb-1">Tagline Toko</label>
+                <input type="text" id="settingTagline" placeholder="Homemade Artisan Cookies • Sampang, Madura" class="w-full px-3.5 py-2 rounded-xl bg-cream border border-borderwarm text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-espresso mb-1">Nomor WhatsApp Admin (08... atau 628...)</label>
+                <input type="text" id="settingWaNumber" placeholder="081234567890" class="w-full px-3.5 py-2 rounded-xl bg-cream border border-borderwarm text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-espresso mb-1">Kota Asal</label>
+                <input type="text" id="settingOriginCity" placeholder="Sampang, Madura" class="w-full px-3.5 py-2 rounded-xl bg-cream border border-borderwarm text-sm" />
+              </div>
+              <div class="sm:col-span-2">
+                <label class="block text-xs font-bold text-espresso mb-1">PIN Penjual (Opsional — kosongkan untuk hapus PIN)</label>
+                <input type="text" id="settingSellerPin" maxlength="8" placeholder="Contoh: 1234" class="w-full px-3.5 py-2 rounded-xl bg-cream border border-borderwarm text-sm" />
+              </div>
+            </div>
+            <div class="flex justify-end">
+              <button type="button" onclick="saveStoreSettings()" class="px-5 py-2.5 rounded-xl bg-espresso hover:bg-[#3D2318] text-white text-xs font-bold transition-colors">
+                Simpan Info Toko &amp; PIN
+              </button>
+            </div>
+          </div>
+
+          <!-- Permanent Export & JSON Backup -->
+          <div class="bg-gradient-to-br from-amber-50 via-orange-50/70 to-sand p-5 rounded-2xl border border-amber-500/30 space-y-4">
+            <div>
+              <span class="inline-block px-2.5 py-0.5 rounded-full bg-amberwarm text-white text-[11px] font-bold mb-1">
+                Simpan Permanen
+              </span>
+              <h4 class="font-display font-bold text-base text-espresso">Download index.html Terbaru (Siap Upload)</h4>
+              <p class="text-xs text-cocoa leading-relaxed mt-1">
+                Menyematkan seluruh menu cookies, foto produk, gambar QRIS, rekening bank, dan PIN ke dalam satu file <strong>index.html</strong> mandiri yang siap diunggah permanen ke Netlify Drop atau Vercel.
+              </p>
+            </div>
+
+            <button type="button" onclick="downloadStandaloneHTML()" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-espresso hover:bg-[#3D2318] text-white text-xs font-bold shadow-md transition-all active:scale-95">
+              <span>Download index.html Terbaru (Siap Upload)</span>
+            </button>
+
+            <div class="pt-3 border-t border-borderwarm flex flex-wrap items-center justify-between gap-2 text-xs">
+              <div class="flex items-center gap-2">
+                <button type="button" onclick="exportJsonBackup()" class="px-3 py-1.5 rounded-lg bg-white hover:bg-sand border border-borderwarm font-semibold text-espresso">
+                  Backup JSON
+                </button>
+                <label class="cursor-pointer px-3 py-1.5 rounded-lg bg-white hover:bg-sand border border-borderwarm font-semibold text-espresso">
+                  Restore JSON
+                  <input type="file" accept=".json" onchange="importJsonBackup(event)" class="hidden" />
+                </label>
+              </div>
+              <button type="button" onclick="resetDefaultCatalog()" class="font-semibold text-red-600 hover:underline">
+                Reset Data Bawaan
+              </button>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== TOAST NOTIFICATION ==================== -->
+  <div id="toastNotification" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-[70] pointer-events-none opacity-0 translate-y-4 transition-all duration-300">
+    <div class="bg-espresso text-white px-5 py-3 rounded-2xl shadow-xl flex items-center gap-2.5 text-sm font-semibold border border-amber-400/30">
+      <span class="w-2 h-2 rounded-full bg-amber-300 shrink-0"></span>
+      <span id="toastMessage">Berhasil!</span>
+    </div>
+  </div>
+
+  <!-- ==================== EMBEDDED STORE DATA (SAFE JSON) ==================== -->
+  <script id="embedded-store-data" type="application/json">
+  {
+    "settings": {
+      "brandName": "Sunrise Dessert",
+      "tagline": "Homemade Artisan Cookies • Sampang, Madura",
+      "waNumber": "6281234567890",
+      "originCity": "Sampang, Madura",
+      "sellerPin": ""
+    },
+    "paymentConfig": {
+      "qrisEnabled": true,
+      "qrisMerchant": "Sunrise Dessert",
+      "qrisImage": "",
+      "bankEnabled": true,
+      "bankAccounts": [
+        {
+          "id": "bank-1",
+          "bankName": "BCA",
+          "accountNumber": "1234567890",
+          "accountHolder": "Sunrise Dessert"
+        }
+      ],
+      "codEnabled": true
+    },
+    "products": [
+      {
+        "id": "ck-belgian-chocochip",
+        "name": "Classic Belgian Choco Chip",
+        "category": "Soft & Chewy Cookies",
+        "price": 18000,
+        "badge": "Best Seller",
+        "inStock": true,
+        "shelfLife": "Berat ±85g/pc • Tahan 14 hari suhu ruang (sealed)",
+        "desc": "Soft-baked cookie tebal dengan pinggiran renyah dan bagian tengah chewy lembut, dipanggang dengan aroma brown butter wangi serta lelehan Belgian dark & milk couverture chocolate.",
+        "photo": "",
+        "artType": "cookie-classic"
+      },
+      {
+        "id": "ck-redvelvet-creamcheese",
+        "name": "Red Velvet Cream Cheese Cookies",
+        "category": "Soft & Chewy Cookies",
+        "price": 22000,
+        "badge": "Best Seller",
+        "inStock": true,
+        "shelfLife": "Berat ±90g/pc • Tahan 7 hari suhu ruang / 14 hari kulkas",
+        "desc": "Adonan red velvet cocoa lembut berwarna merah marun alami dengan isian cream cheese lumer di bagian tengah serta taburan white chocolate chunks yang creamy.",
+        "photo": "",
+        "artType": "cookie-redvelvet"
+      },
+      {
+        "id": "ck-matcha-whitechoco",
+        "name": "Matcha White Choco Soft Cookie",
+        "category": "Soft & Chewy Cookies",
+        "price": 22000,
+        "badge": "Favorit Luar Kota",
+        "inStock": true,
+        "shelfLife": "Berat ±85g/pc • Tahan 14 hari suhu ruang (sealed)",
+        "desc": "Perpaduan bubuk uji matcha Jepang yang harum dengan potongan white chocolate manis lembut, menghasilkan rasa earthy dan creamy yang seimbang di setiap gigitan.",
+        "photo": "",
+        "artType": "cookie-matcha"
+      },
+      {
+        "id": "ck-double-dark-fudge",
+        "name": "Double Dark Fudge Brownie Cookie",
+        "category": "Soft & Chewy Cookies",
+        "price": 20000,
+        "badge": "Fresh Batch",
+        "inStock": true,
+        "shelfLife": "Berat ±85g/pc • Tahan 14 hari suhu ruang (sealed)",
+        "desc": "Tekstur fudgy mirip brownies panggang dengan permukaan shiny crust tipis, menggunakan dark cocoa pekat dan dark chocolate chunks 60% yang rich tanpa rasa enek.",
+        "photo": "",
+        "artType": "cookie-dark"
+      },
+      {
+        "id": "ck-nastar-wisman-toples",
+        "name": "Nastar Wisman Premium Toples",
+        "category": "Kue Kering & Toples",
+        "price": 68000,
+        "badge": "Best Seller",
+        "inStock": true,
+        "shelfLife": "Toples 350g • Tahan hingga 3 minggu suhu ruang",
+        "desc": "Kue kering nastar klasik yang lumer di mulut berkat adonan mentega Wisman asli, olesan kuning telur keemasan, dan selai nanas madu homemade manis-asam segar.",
+        "photo": "",
+        "artType": "cookie-nastar"
+      },
+      {
+        "id": "ck-sunrise-gift-hampers",
+        "name": "Sunrise Gift Hampers Box",
+        "category": "Hampers & Bundling",
+        "price": 78000,
+        "badge": "Favorit Luar Kota",
+        "inStock": true,
+        "shelfLife": "Isi 4 Soft Cookies (@85g) • Individual sealed + gift box",
+        "desc": "Paket bingkisan eksklusif berisi 4 varian best seller (Belgian Choco Chip, Red Velvet Cream Cheese, Matcha White Choco, Double Dark Fudge) lengkap dengan pita & kartu ucapan.",
+        "photo": "",
+        "artType": "cookie-box"
+      }
+    ]
+  }
+  </script>
+
+  <!-- ==================== DEFENSIVE JAVASCRIPT APPLICATION ==================== -->
+  <script>
+    const STORE_STORAGE_KEY = 'sunrise_dessert_cookies_v2';
+    const LEGACY_STORAGE_KEYS = ['sunrise_dessert_store_v1'];
+    const CART_STORAGE_KEY = 'sunrise_dessert_cart_v2';
+
+    const VALID_COOKIE_CATEGORIES = [
+      'Soft & Chewy Cookies',
+      'Kue Kering & Toples',
+      'Hampers & Bundling'
+    ];
+
+    function isNonCookieItem(item) {
+      if (!item || typeof item !== 'object') return true;
+      const combined = `${item.name || ''} ${item.category || ''} ${item.desc || ''}`.toLowerCase();
+      return combined.includes('chicken') || combined.includes('popcorn') || combined.includes('ayam');
+    }
+
+    function normalizeCookieCategory(cat) {
+      if (VALID_COOKIE_CATEGORIES.includes(cat)) return cat;
+      const lower = String(cat || '').toLowerCase();
+      if (lower.includes('toples') || lower.includes('kering') || lower.includes('nastar')) return 'Kue Kering & Toples';
+      if (lower.includes('hampers') || lower.includes('bundling') || lower.includes('box')) return 'Hampers & Bundling';
+      return 'Soft & Chewy Cookies';
+    }
+
+    function normalizeWaNumber(raw) {
+      let digits = String(raw || '').replace(/[^0-9]/g, '');
+      if (digits.startsWith('0')) {
+        digits = '62' + digits.slice(1);
+      } else if (digits.startsWith('8')) {
+        digits = '62' + digits;
+      }
+      return digits || '6281234567890';
+    }
+
+    function sanitizeProductsList(rawList, fallbackList) {
+      if (!Array.isArray(rawList)) return JSON.parse(JSON.stringify(fallbackList));
+      const cleaned = rawList
+        .filter(item => item && typeof item === 'object' && item.name && !isNonCookieItem(item))
+        .map((item, idx) => ({
+          id: String(item.id || ('ck-' + Date.now() + '-' + idx)),
+          name: String(item.name).trim(),
+          category: normalizeCookieCategory(item.category),
+          price: Math.max(0, Number(item.price) || 0),
+          badge: String(item.badge || ''),
+          inStock: item.inStock !== false,
+          shelfLife: String(item.shelfLife || 'Tahan 14 hari suhu ruang (kemasan sealed)'),
+          desc: String(item.desc || 'Dipanggang segar dari dapur Sunrise Dessert dengan bahan premium pilihan.'),
+          photo: String(item.photo || ''),
+          artType: String(item.artType || 'cookie-classic')
+        }));
+      return cleaned.length > 0 ? cleaned : JSON.parse(JSON.stringify(fallbackList));
+    }
+
+    function getEmbeddedStoreData() {
+      const hardFallback = {
+        settings: {
+          brandName: 'Sunrise Dessert',
+          tagline: 'Homemade Artisan Cookies • Sampang, Madura',
+          waNumber: '6281234567890',
+          originCity: 'Sampang, Madura',
+          sellerPin: ''
+        },
+        paymentConfig: {
+          qrisEnabled: true,
+          qrisMerchant: 'Sunrise Dessert',
+          qrisImage: '',
+          bankEnabled: true,
+          bankAccounts: [
+            { id: 'bank-1', bankName: 'BCA', accountNumber: '1234567890', accountHolder: 'Sunrise Dessert' }
+          ],
+          codEnabled: true
+        },
+        products: []
+      };
+
+      try {
+        const el = document.getElementById('embedded-store-data');
+        if (el && el.textContent && el.textContent.trim()) {
+          const parsed = JSON.parse(el.textContent);
+          return {
+            settings: Object.assign({}, hardFallback.settings, parsed.settings || {}),
+            paymentConfig: Object.assign({}, hardFallback.paymentConfig, parsed.paymentConfig || {}),
+            products: Array.isArray(parsed.products) ? parsed.products : []
+          };
+        }
+      } catch (e) {
+        console.warn('Embedded data fallback triggered:', e);
+      }
+      return hardFallback;
+    }
+
+    const EMBEDDED_DEFAULT = getEmbeddedStoreData();
+
+    function loadInitialStoreState() {
+      // Remove legacy storage keys that may contain old non-cookie schemas
+      LEGACY_STORAGE_KEYS.forEach(oldKey => {
+        try {
+          const oldRaw = localStorage.getItem(oldKey);
+          if (oldRaw && !localStorage.getItem(STORE_STORAGE_KEY)) {
+            const oldParsed = JSON.parse(oldRaw);
+            const migrated = {
+              settings: Object.assign({}, EMBEDDED_DEFAULT.settings, oldParsed.settings || {}),
+              paymentConfig: Object.assign({}, EMBEDDED_DEFAULT.paymentConfig, oldParsed.paymentConfig || {}),
+              products: sanitizeProductsList(oldParsed.products, EMBEDDED_DEFAULT.products)
+            };
+            localStorage.setItem(STORE_STORAGE_KEY, JSON.stringify(migrated));
+          }
+          localStorage.removeItem(oldKey);
+        } catch (e) {
+          try { localStorage.removeItem(oldKey); } catch (_) {}
+        }
+      });
+
+      try {
+        const savedRaw = localStorage.getItem(STORE_STORAGE_KEY);
+        if (savedRaw) {
+          const parsed = JSON.parse(savedRaw);
+          if (parsed && typeof parsed === 'object') {
+            const safeSettings = Object.assign({}, EMBEDDED_DEFAULT.settings, parsed.settings || {});
+            safeSettings.waNumber = normalizeWaNumber(safeSettings.waNumber);
+
+            const safePayment = Object.assign({}, EMBEDDED_DEFAULT.paymentConfig, parsed.paymentConfig || {});
+            if (!Array.isArray(safePayment.bankAccounts)) {
+              safePayment.bankAccounts = [];
+            }
+
+            const safeProducts = sanitizeProductsList(parsed.products, EMBEDDED_DEFAULT.products);
+            const cleanState = {
+              settings: safeSettings,
+              paymentConfig: safePayment,
+              products: safeProducts
+            };
+            localStorage.setItem(STORE_STORAGE_KEY, JSON.stringify(cleanState));
+            return cleanState;
+          }
+        }
+      } catch (e) {
+        console.warn('Resetting corrupted localStorage:', e);
+        try { localStorage.removeItem(STORE_STORAGE_KEY); } catch (_) {}
+      }
+
+      return {
+        settings: Object.assign({}, EMBEDDED_DEFAULT.settings),
+        paymentConfig: JSON.parse(JSON.stringify(EMBEDDED_DEFAULT.paymentConfig)),
+        products: sanitizeProductsList(EMBEDDED_DEFAULT.products, [])
+      };
+    }
+
+    let storeState = loadInitialStoreState();
+    let products = storeState.products;
+    let storeSettings = storeState.settings;
+    let paymentConfig = storeState.paymentConfig;
+
+    function loadSafeCart() {
+      try {
+        const raw = localStorage.getItem(CART_STORAGE_KEY);
+        if (!raw) return [];
+        const parsed = JSON.parse(raw);
+        if (!Array.isArray(parsed)) return [];
+        return parsed
+          .filter(c => c && typeof c === 'object' && products.some(p => p.id === c.id && p.inStock !== false))
+          .map(c => ({ id: String(c.id), qty: Math.max(1, parseInt(c.qty, 10) || 1) }));
+      } catch (e) {
+        try { localStorage.removeItem(CART_STORAGE_KEY); } catch (_) {}
+        return [];
+      }
+    }
+
+    let cart = loadSafeCart();
+    let activeCategory = 'Semua Varian';
+    let currentSearchQuery = '';
+    let currentFormPhotoData = '';
+    let sellerUnlockedThisSession = false;
+    let currentCheckoutStep = 1;
+    let selectedPaymentMethod = 'QRIS';
+    let detailModalProductId = null;
+    let detailModalQty = 1;
+    let toastTimer = null;
+
+    function persistAllStoreData() {
+      try {
+        const payload = {
+          settings: storeSettings,
+          paymentConfig: paymentConfig,
+          products: products
+        };
+        localStorage.setItem(STORE_STORAGE_KEY, JSON.stringify(payload));
+        return true;
+      } catch (err) {
+        showToast('Memori browser penuh! Gunakan foto berukuran lebih kecil.');
+        return false;
+      }
+    }
+
+    // ==================== HELPER UTILITIES ====================
+    function formatRupiah(num) {
+      return 'Rp ' + (Number(num) || 0).toLocaleString('id-ID');
+    }
+
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toastNotification');
+      const toastMsg = document.getElementById('toastMessage');
+      if (!toast || !toastMsg) return;
+      toastMsg.textContent = msg;
+      toast.classList.remove('opacity-0', 'translate-y-4');
+      toast.classList.add('opacity-100', 'translate-y-0');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('opacity-0', 'translate-y-4');
+        toast.classList.remove('opacity-100', 'translate-y-0');
+      }, 2600);
+    }
+
+    function copyTextToClipboard(text, successMsg = 'Berhasil disalin!') {
+      try {
+        const tempArea = document.createElement('textarea');
+        tempArea.value = text;
+        tempArea.style.position = 'fixed';
+        tempArea.style.left = '-9999px';
+        document.body.appendChild(tempArea);
+        tempArea.select();
+        document.execCommand('copy');
+        document.body.removeChild(tempArea);
+        showToast(successMsg);
+      } catch (e) {
+        showToast('Gagal menyalin teks.');
+      }
+    }
+
+    // ==================== INLINE SVG COOKIE ARTWORK ====================
+    function getCookieArtworkSVG(artType, category, sizeClass = 'w-full h-36') {
+      if (artType === 'cookie-redvelvet') {
+        return `
+          <svg viewBox="0 0 200 130" class="${sizeClass}" fill="none">
+            <circle cx="100" cy="65" r="46" fill="#991B1B" />
+            <circle cx="100" cy="65" r="41" fill="#B91C1C" />
+            <circle cx="84" cy="52" r="6" fill="#FFFBEB" />
+            <circle cx="116" cy="54" r="6" fill="#FFFBEB" />
+            <circle cx="100" cy="70" r="9.5" fill="#FEF3C7" stroke="#FDE68A" stroke-width="2" />
+            <circle cx="82" cy="80" r="5" fill="#FFFBEB" />
+            <circle cx="117" cy="79" r="5" fill="#FFFBEB" />
+          </svg>`;
+      }
+      if (artType === 'cookie-dark') {
+        return `
+          <svg viewBox="0 0 200 130" class="${sizeClass}" fill="none">
+            <circle cx="100" cy="65" r="46" fill="#3E2723" />
+            <circle cx="100" cy="65" r="41" fill="#4E342E" />
+            <rect x="78" y="46" width="12" height="10" rx="3" transform="rotate(-12 78 46)" fill="#1C0E08" />
+            <rect x="108" y="45" width="13" height="10" rx="3" transform="rotate(18 108 45)" fill="#1C0E08" />
+            <rect x="93" y="64" width="14" height="11" rx="3" fill="#1C0E08" />
+            <rect x="77" y="76" width="11" height="9" rx="3" transform="rotate(10 77 76)" fill="#1C0E08" />
+            <rect x="110" y="75" width="12" height="9" rx="3" transform="rotate(-15 110 75)" fill="#1C0E08" />
+          </svg>`;
+      }
+      if (artType === 'cookie-matcha') {
+        return `
+          <svg viewBox="0 0 200 130" class="${sizeClass}" fill="none">
+            <circle cx="100" cy="65" r="46" fill="#4D7C0F" />
+            <circle cx="100" cy="65" r="41" fill="#65A30D" />
+            <ellipse cx="83" cy="50" rx="6.5" ry="5" transform="rotate(-15 83 50)" fill="#FFFBEB" />
+            <ellipse cx="116" cy="52" rx="7" ry="5" transform="rotate(20 116 52)" fill="#FEF3C7" />
+            <ellipse cx="100" cy="68" rx="8" ry="6" fill="#FFFBEB" />
+            <ellipse cx="82" cy="82" rx="6" ry="4.5" fill="#FEF3C7" />
+            <ellipse cx="117" cy="80" rx="6.5" ry="5" fill="#FFFBEB" />
+          </svg>`;
+      }
+      if (category === 'Kue Kering & Toples' || artType === 'cookie-nastar') {
+        return `
+          <svg viewBox="0 0 200 130" class="${sizeClass}" fill="none">
+            <rect x="64" y="34" width="72" height="74" rx="14" fill="#FFFBEB" stroke="#D97706" stroke-width="2.5" />
+            <rect x="60" y="24" width="80" height="14" rx="7" fill="#D97706" />
+            <circle cx="86" cy="62" r="11" fill="#F59E0B" stroke="#B45309" stroke-width="1.5" />
+            <circle cx="114" cy="62" r="11" fill="#F59E0B" stroke="#B45309" stroke-width="1.5" />
+            <circle cx="86" cy="88" r="11" fill="#FBBF24" stroke="#B45309" stroke-width="1.5" />
+            <circle cx="114" cy="88" r="11" fill="#FBBF24" stroke="#B45309" stroke-width="1.5" />
+            <circle cx="100" cy="75" r="11" fill="#F59E0B" stroke="#B45309" stroke-width="1.5" />
+          </svg>`;
+      }
+      if (category === 'Hampers & Bundling' || artType === 'cookie-box') {
+        return `
+          <svg viewBox="0 0 200 130" class="${sizeClass}" fill="none">
+            <rect x="52" y="34" width="96" height="68" rx="14" fill="#FEF3C7" stroke="#B45309" stroke-width="2.5" />
+            <circle cx="80" cy="56" r="14" fill="#C27838" />
+            <circle cx="120" cy="56" r="14" fill="#B91C1C" />
+            <circle cx="80" cy="84" r="14" fill="#4E342E" />
+            <circle cx="120" cy="84" r="14" fill="#65A30D" />
+            <path d="M100 34V102M52 68H148" stroke="#D97706" stroke-width="3" />
+          </svg>`;
+      }
+      return `
+        <svg viewBox="0 0 200 130" class="${sizeClass}" fill="none">
+          <circle cx="100" cy="65" r="46" fill="#C27838" />
+          <circle cx="100" cy="65" r="41" fill="#D48846" />
+          <circle cx="83" cy="50" r="6" fill="#2C1810" />
+          <circle cx="115" cy="51" r="6.5" fill="#2C1810" />
+          <circle cx="100" cy="67" r="7" fill="#1F100A" />
+          <circle cx="82" cy="81" r="5.5" fill="#2C1810" />
+          <circle cx="116" cy="80" r="6" fill="#2C1810" />
+        </svg>`;
+    }
+
+    // ==================== STOREFRONT CATALOG RENDERING ====================
+    function syncSearchInputs(val) {
+      currentSearchQuery = String(val || '');
+      const headerInput = document.getElementById('headerSearchInput');
+      const catalogInput = document.getElementById('catalogSearchInput');
+      if (headerInput && headerInput.value !== currentSearchQuery) headerInput.value = currentSearchQuery;
+      if (catalogInput && catalogInput.value !== currentSearchQuery) catalogInput.value = currentSearchQuery;
+      renderMenu();
+    }
+
+    function setCategory(cat) {
+      activeCategory = cat;
+      document.querySelectorAll('.cat-btn').forEach(btn => {
+        if (btn.dataset.cat === cat) {
+          btn.className = 'cat-btn shrink-0 px-4 py-2.5 rounded-xl text-sm font-bold bg-espresso text-white shadow-sm transition-all';
+        } else {
+          btn.className = 'cat-btn shrink-0 px-4 py-2.5 rounded-xl text-sm font-semibold bg-white text-cocoa hover:text-espresso border border-borderwarm transition-all';
+        }
+      });
+      renderMenu();
+    }
+
+    function resetFilters() {
+      syncSearchInputs('');
+      setCategory('Semua Varian');
+    }
+
+    function getBadgeStyle(badge) {
+      if (badge === 'Best Seller') return 'bg-amber-100 text-caramel border-amber-300/80';
+      if (badge === 'Favorit Luar Kota') return 'bg-emerald-50 text-sage border-emerald-200';
+      if (badge === 'Pre-Order' || badge === 'Limited Edition') return 'bg-purple-50 text-purple-800 border-purple-200';
+      return 'bg-orange-50 text-orange-800 border-orange-200';
+    }
+
+    function renderMenu() {
+      const grid = document.getElementById('menuGrid');
+      const emptyState = document.getElementById('emptyMenuState');
+      const query = currentSearchQuery.toLowerCase().trim();
+
+      const filtered = products.filter(item => {
+        const matchCat = activeCategory === 'Semua Varian' || item.category === activeCategory;
+        const matchQuery = !query ||
+          item.name.toLowerCase().includes(query) ||
+          item.desc.toLowerCase().includes(query) ||
+          item.category.toLowerCase().includes(query);
+        return matchCat && matchQuery;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = '';
+        emptyState.classList.remove('hidden');
+        return;
+      }
+
+      emptyState.classList.add('hidden');
+      grid.innerHTML = filtered.map(item => {
+        const isAvailable = item.inStock !== false;
+        const hasPhoto = Boolean(item.photo && item.photo.trim());
+        const cartEntry = cart.find(c => c.id === item.id);
+        const qtyInCart = cartEntry ? cartEntry.qty : 0;
+
+        const badgeHtml = item.badge
+          ? `<span class="absolute top-3 left-3 z-10 px-2.5 py-1 rounded-full text-[11px] font-bold border shadow-2xs ${getBadgeStyle(item.badge)}">${escapeHtml(item.badge)}</span>`
+          : '';
+
+        const stockTagHtml = isAvailable
+          ? `<span class="px-2 py-0.5 rounded-md bg-emerald-50 text-sage border border-emerald-200 text-[10px] font-bold">Stok Tersedia</span>`
+          : `<span class="px-2 py-0.5 rounded-md bg-red-50 text-red-700 border border-red-200 text-[10px] font-bold">Stok Habis</span>`;
+
+        const soldOutOverlay = !isAvailable
+          ? `<div class="absolute inset-0 z-10 bg-espresso/55 backdrop-blur-[1px] flex items-center justify-center">
+               <span class="px-3.5 py-1.5 rounded-full bg-white text-espresso font-bold text-xs uppercase tracking-wider shadow">Stok Habis</span>
+             </div>`
+          : '';
+
+        const mediaHtml = hasPhoto
+          ? `<img src="${escapeHtml(item.photo)}" alt="${escapeHtml(item.name)}" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+             <div class="hidden w-full h-48 p-4 items-center justify-center">${getCookieArtworkSVG(item.artType, item.category, 'w-full h-36')}</div>`
+          : `<div class="w-full h-48 p-4 flex items-center justify-center group-hover:scale-105 transition-transform duration-300">
+               ${getCookieArtworkSVG(item.artType, item.category, 'w-full h-36')}
+             </div>`;
+
+        let actionControlHtml = '';
+        if (!isAvailable) {
+          actionControlHtml = `<button type="button" disabled class="px-4 py-2.5 rounded-xl bg-sand text-cocoa text-xs font-bold cursor-not-allowed">Habis</button>`;
+        } else if (qtyInCart > 0) {
+          actionControlHtml = `
+            <div class="inline-flex items-center gap-1.5 bg-sand border border-amber-300 rounded-xl p-1">
+              <button type="button" onclick="updateQty('${item.id}', -1)" aria-label="Kurangi" class="w-8 h-8 rounded-lg bg-white hover:bg-amber-100 text-espresso font-bold flex items-center justify-center transition-colors">-</button>
+              <span class="w-6 text-center text-xs font-bold text-espresso">${qtyInCart}</span>
+              <button type="button" onclick="updateQty('${item.id}', 1)" aria-label="Tambah" class="w-8 h-8 rounded-lg bg-amberwarm hover:bg-caramel text-white font-bold flex items-center justify-center transition-colors">+</button>
+            </div>`;
+        } else {
+          actionControlHtml = `
+            <button type="button" onclick="addToCart('${item.id}', 1)" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-amberwarm hover:bg-caramel text-white text-xs sm:text-sm font-bold shadow-sm transition-all active:scale-95">
+              <span>+ Tambah</span>
+            </button>`;
+        }
+
+        return `
+          <div class="bg-white rounded-3xl p-4 sm:p-5 shadow-card border border-borderwarm flex flex-col justify-between hover:shadow-soft hover:-translate-y-1 transition-all duration-200 group ${!isAvailable ? 'opacity-85' : ''}">
+            <div>
+              <div onclick="openProductDetail('${item.id}')" class="relative rounded-2xl bg-gradient-to-br from-amber-50/90 to-sand mb-4 overflow-hidden border border-borderwarm cursor-pointer">
+                ${badgeHtml}
+                ${soldOutOverlay}
+                ${mediaHtml}
+              </div>
+
+              <div class="space-y-1.5">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-amberwarm">${escapeHtml(item.category)}</span>
+                  ${stockTagHtml}
+                </div>
+                <h3 onclick="openProductDetail('${item.id}')" class="font-display font-bold text-lg text-espresso leading-snug cursor-pointer hover:text-amberwarm transition-colors">
+                  ${escapeHtml(item.name)}
+                </h3>
+                <p class="text-xs sm:text-sm text-cocoa leading-relaxed line-clamp-2">${escapeHtml(item.desc)}</p>
+              </div>
+            </div>
+
+            <div class="pt-4 mt-4 border-t border-borderwarm flex items-center justify-between gap-3">
+              <div>
+                <span class="text-[11px] text-cocoa block">Harga</span>
+                <span class="font-display font-bold text-lg text-espresso">${formatRupiah(item.price)}</span>
+              </div>
+              ${actionControlHtml}
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // ==================== PRODUCT DETAIL LIGHTBOX ====================
+    function openProductDetail(productId) {
+      const item = products.find(p => p.id === productId);
+      if (!item) return;
+
+      detailModalProductId = item.id;
+      detailModalQty = 1;
+      document.getElementById('detailQtyVal').textContent = '1';
+
+      const mediaContainer = document.getElementById('detailMediaContainer');
+      const hasPhoto = Boolean(item.photo && item.photo.trim());
+      if (hasPhoto) {
+        mediaContainer.innerHTML = `<img src="${escapeHtml(item.photo)}" alt="${escapeHtml(item.name)}" class="w-full h-full object-cover" onerror="this.parentElement.innerHTML='<div class=\\'p-8 w-full flex items-center justify-center\\'>${getCookieArtworkSVG(item.artType, item.category, 'w-64 h-44').replace(/"/g, '&quot;')}</div>'" />`;
+      } else {
+        mediaContainer.innerHTML = `<div class="p-8 w-full flex items-center justify-center">${getCookieArtworkSVG(item.artType, item.category, 'w-64 h-44')}</div>`;
+      }
+
+      document.getElementById('detailCategory').textContent = item.category;
+      const badgeEl = document.getElementById('detailBadge');
+      if (item.badge) {
+        badgeEl.textContent = item.badge;
+        badgeEl.className = `px-2.5 py-0.5 rounded-full text-[11px] font-bold border ${getBadgeStyle(item.badge)}`;
+        badgeEl.classList.remove('hidden');
+      } else {
+        badgeEl.classList.add('hidden');
+      }
+
+      const isAvailable = item.inStock !== false;
+      const stockEl = document.getElementById('detailStockBadge');
+      stockEl.textContent = isAvailable ? 'Stok Tersedia' : 'Stok Habis';
+      stockEl.className = isAvailable
+        ? 'px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-100 text-sage'
+        : 'px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-red-100 text-red-800';
+
+      document.getElementById('detailName').textContent = item.name;
+      document.getElementById('detailPrice').textContent = formatRupiah(item.price);
+      document.getElementById('detailShelfLife').textContent = item.shelfLife || 'Tahan 14 hari suhu ruang (kemasan sealed)';
+      document.getElementById('detailDesc').textContent = item.desc;
+
+      const addBtn = document.getElementById('detailAddCartBtn');
+      if (isAvailable) {
+        addBtn.disabled = false;
+        addBtn.className = 'w-full py-3.5 px-6 rounded-2xl bg-amberwarm hover:bg-caramel text-white font-bold text-sm shadow-glow flex items-center justify-center gap-2 transition-all';
+        addBtn.textContent = '+ Tambah ke Keranjang';
+        addBtn.onclick = () => {
+          addToCart(item.id, detailModalQty);
+          closeProductDetail();
+        };
+      } else {
+        addBtn.disabled = true;
+        addBtn.className = 'w-full py-3.5 px-6 rounded-2xl bg-sand text-cocoa font-bold text-sm flex items-center justify-center gap-2 cursor-not-allowed';
+        addBtn.textContent = 'Maaf, Stok Sedang Habis';
+        addBtn.onclick = null;
+      }
+
+      const modal = document.getElementById('productDetailModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function changeDetailQty(delta) {
+      detailModalQty = Math.max(1, detailModalQty + delta);
+      document.getElementById('detailQtyVal').textContent = String(detailModalQty);
+    }
+
+    function closeProductDetail() {
+      const modal = document.getElementById('productDetailModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    // ==================== CART & 4-STEP CHECKOUT ====================
+    function saveCart() {
+      try {
+        localStorage.setItem(CART_STORAGE_KEY, JSON.stringify(cart));
+      } catch (_) {}
+      updateCartUI();
+      renderMenu();
+    }
+
+    function addToCart(productId, qtyToAdd = 1) {
+      const product = products.find(p => p.id === productId);
+      if (!product || product.inStock === false) return;
+
+      const existing = cart.find(c => c.id === productId);
+      if (existing) {
+        existing.qty += qtyToAdd;
+      } else {
+        cart.push({ id: product.id, qty: qtyToAdd });
+      }
+      saveCart();
+      showToast(`"${product.name}" (${qtyToAdd}x) masuk keranjang!`);
+    }
+
+    function updateQty(productId, delta) {
+      const idx = cart.findIndex(c => c.id === productId);
+      if (idx === -1) return;
+      cart[idx].qty += delta;
+      if (cart[idx].qty <= 0) {
+        cart.splice(idx, 1);
+      }
+      saveCart();
+    }
+
+    function removeFromCart(productId) {
+      cart = cart.filter(c => c.id !== productId);
+      saveCart();
+    }
+
+    function toggleCart(open) {
+      const overlay = document.getElementById('cartOverlay');
+      const drawer = document.getElementById('cartDrawer');
+      if (open) {
+        if (cart.length > 0 && currentCheckoutStep > 4) currentCheckoutStep = 1;
+        updateCartUI();
+        overlay.classList.remove('hidden');
+        setTimeout(() => drawer.classList.remove('translate-x-full'), 10);
+      } else {
+        drawer.classList.add('translate-x-full');
+        setTimeout(() => overlay.classList.add('hidden'), 280);
+      }
+    }
+
+    function goToCheckoutStep(step) {
+      if (cart.length === 0) return;
+      if (step >= 3) {
+        const name = document.getElementById('custName').value.trim();
+        const phone = document.getElementById('custPhone').value.trim();
+        const address = document.getElementById('custAddress').value.trim();
+        if (!name || !phone || !address) {
+          showToast('Lengkapi Nama, No. WhatsApp, dan Alamat di Tahap 2 dulu ya!');
+          step = 2;
+        }
+      }
+      currentCheckoutStep = step;
+      renderCheckoutStepView();
+      document.getElementById('drawerScrollBody').scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function validateStep2AndProceed() {
+      const name = document.getElementById('custName').value.trim();
+      const phone = document.getElementById('custPhone').value.trim();
+      const address = document.getElementById('custAddress').value.trim();
+      if (!name || !phone || !address) {
+        showToast('Mohon isi Nama Lengkap, No. WhatsApp, dan Alamat Lengkap!');
+        return;
+      }
+      goToCheckoutStep(3);
+    }
+
+    function renderCheckoutStepView() {
+      const stepper = document.getElementById('checkoutStepperBar');
+      const emptyBox = document.getElementById('emptyCartBox');
+      const steps = [1, 2, 3, 4].map(n => document.getElementById(`checkoutStep${n}`));
+
+      if (cart.length === 0) {
+        stepper.classList.add('hidden');
+        emptyBox.classList.remove('hidden');
+        steps.forEach(el => el.classList.add('hidden'));
+        return;
+      }
+
+      stepper.classList.remove('hidden');
+      emptyBox.classList.add('hidden');
+      steps.forEach(el => el.classList.add('hidden'));
+
+      for (let i = 1; i <= 4; i++) {
+        const pill = document.getElementById(`stepPill${i}`);
+        if (i === currentCheckoutStep) {
+          pill.className = 'flex flex-col items-center p-1.5 rounded-xl bg-espresso text-white shadow-2xs transition-all';
+        } else if (i < currentCheckoutStep) {
+          pill.className = 'flex flex-col items-center p-1.5 rounded-xl bg-amber-100 text-caramel border border-amber-300 transition-all';
+        } else {
+          pill.className = 'flex flex-col items-center p-1.5 rounded-xl bg-white text-cocoa border border-borderwarm transition-all';
+        }
+      }
+
+      if (currentCheckoutStep === 3) renderPaymentOptionsStep3();
+      document.getElementById(`checkoutStep${currentCheckoutStep}`).classList.remove('hidden');
+    }
+
+    function updateCartUI() {
+      const badge = document.getElementById('cartBadge');
+      const container = document.getElementById('cartItemsContainer');
+      const step1Subtotal = document.getElementById('step1Subtotal');
+
+      const totalQty = cart.reduce((sum, item) => sum + item.qty, 0);
+      badge.textContent = String(totalQty);
+
+      if (cart.length === 0) {
+        currentCheckoutStep = 1;
+        renderCheckoutStepView();
+        return;
+      }
+
+      let subtotal = 0;
+      container.innerHTML = cart.map(item => {
+        const prod = products.find(p => p.id === item.id);
+        if (!prod) return '';
+        const itemTotal = prod.price * item.qty;
+        subtotal += itemTotal;
+
+        const thumbHtml = (prod.photo && prod.photo.trim())
+          ? `<img src="${escapeHtml(prod.photo)}" alt="${escapeHtml(prod.name)}" class="w-14 h-14 rounded-xl object-cover shrink-0 border border-borderwarm" />`
+          : `<div class="w-14 h-14 rounded-xl bg-sand flex items-center justify-center shrink-0 p-1.5 border border-borderwarm">${getCookieArtworkSVG(prod.artType, prod.category, 'w-full h-full')}</div>`;
+
+        return `
+          <div class="bg-white p-3 rounded-2xl border border-borderwarm flex items-center justify-between gap-3">
+            ${thumbHtml}
+            <div class="min-w-0 flex-1">
+              <h5 class="font-bold text-sm text-espresso truncate">${escapeHtml(prod.name)}</h5>
+              <p class="text-[11px] text-cocoa">${formatRupiah(prod.price)} / item</p>
+              <p class="text-xs font-bold text-amberwarm mt-0.5">${formatRupiah(itemTotal)}</p>
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <button type="button" onclick="updateQty('${prod.id}', -1)" class="w-7 h-7 rounded-lg bg-sand hover:bg-sandhover text-espresso font-bold flex items-center justify-center">-</button>
+              <span class="w-5 text-center text-xs font-bold">${item.qty}</span>
+              <button type="button" onclick="updateQty('${prod.id}', 1)" class="w-7 h-7 rounded-lg bg-sand hover:bg-sandhover text-espresso font-bold flex items-center justify-center">+</button>
+              <button type="button" onclick="removeFromCart('${prod.id}')" title="Hapus" class="ml-0.5 px-2 py-1 rounded-lg hover:bg-red-50 text-xs font-bold text-red-600">Hapus</button>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      step1Subtotal.textContent = formatRupiah(subtotal);
+      renderCheckoutStepView();
+    }
+
+    // Step 3: Payment Options
+    function selectPaymentOption(methodKey) {
+      selectedPaymentMethod = methodKey;
+      renderPaymentOptionsStep3();
+    }
+
+    function renderPaymentOptionsStep3() {
+      const container = document.getElementById('paymentMethodsContainer');
+      const subtotal = cart.reduce((sum, item) => {
+        const p = products.find(x => x.id === item.id);
+        return sum + (p ? p.price * item.qty : 0);
+      }, 0);
+
+      const availableKeys = [];
+      if (paymentConfig.qrisEnabled) availableKeys.push('QRIS');
+      if (paymentConfig.bankEnabled && paymentConfig.bankAccounts.length > 0) availableKeys.push('Transfer Bank / E-Wallet');
+      if (paymentConfig.codEnabled) availableKeys.push('COD Khusus Area Sampang Kota');
+      if (availableKeys.length > 0 && !availableKeys.includes(selectedPaymentMethod)) {
+        selectedPaymentMethod = availableKeys[0];
+      }
+
+      let html = `
+        <div class="bg-amber-50 border border-amber-300/70 rounded-2xl p-3.5 flex items-center justify-between">
+          <span class="text-xs font-semibold text-espresso">Subtotal Produk:</span>
+          <span class="font-display font-bold text-base text-amberwarm">${formatRupiah(subtotal)}</span>
+        </div>
+      `;
+
+      if (paymentConfig.qrisEnabled) {
+        const isSelected = selectedPaymentMethod === 'QRIS';
+        const hasQrisImg = Boolean(paymentConfig.qrisImage && paymentConfig.qrisImage.trim());
+        html += `
+          <div onclick="selectPaymentOption('QRIS')" class="cursor-pointer rounded-2xl border-2 transition-all p-4 ${isSelected ? 'border-sage bg-white shadow-sm' : 'border-borderwarm bg-white/80 hover:border-amber-400'}">
+            <div class="flex items-center justify-between gap-2">
+              <div>
+                <h5 class="font-bold text-sm text-espresso">QRIS</h5>
+                <p class="text-[11px] text-cocoa">Scan via GoPay, OVO, DANA, ShopeePay &amp; Mobile Banking</p>
+              </div>
+              <div class="w-5 h-5 rounded-full border-2 flex items-center justify-center ${isSelected ? 'border-sage' : 'border-amber-900/30'}">
+                ${isSelected ? '<div class="w-2.5 h-2.5 rounded-full bg-sage"></div>' : ''}
+              </div>
+            </div>
+
+            ${isSelected ? `
+              <div class="mt-4 pt-4 border-t border-borderwarm text-center space-y-3" onclick="event.stopPropagation()">
+                <div class="inline-block px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-[11px] font-bold text-sage">
+                  Merchant: ${escapeHtml(paymentConfig.qrisMerchant || storeSettings.brandName)}
+                </div>
+                ${hasQrisImg ? `
+                  <div class="max-w-[220px] mx-auto p-2.5 rounded-2xl bg-cream border border-borderwarm shadow-2xs">
+                    <img src="${escapeHtml(paymentConfig.qrisImage)}" alt="QRIS" class="w-full h-auto rounded-xl object-contain" />
+                  </div>
+                  <button type="button" onclick="openQrisZoom()" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-sage hover:bg-emerald-800 text-white text-xs font-bold shadow-2xs">
+                    <span>Perbesar QRIS</span>
+                  </button>
+                ` : `
+                  <div class="p-4 rounded-2xl bg-sand/70 border border-dashed border-amber-900/20 text-xs text-cocoa">
+                    Kode QRIS akan dikirimkan admin saat konfirmasi pesanan di WhatsApp.
+                  </div>
+                `}
+              </div>
+            ` : ''}
+          </div>
+        `;
+      }
+
+      if (paymentConfig.bankEnabled && paymentConfig.bankAccounts.length > 0) {
+        const isSelected = selectedPaymentMethod === 'Transfer Bank / E-Wallet';
+        const bankCards = paymentConfig.bankAccounts.map(b => `
+          <div class="p-3 rounded-xl bg-cream border border-borderwarm flex items-center justify-between gap-2">
+            <div class="min-w-0">
+              <span class="inline-block px-2 py-0.5 rounded bg-amber-100 text-caramel text-[10px] font-bold mb-1">${escapeHtml(b.bankName)}</span>
+              <p class="font-mono font-bold text-sm text-espresso tracking-wide">${escapeHtml(b.accountNumber)}</p>
+              <p class="text-[11px] text-cocoa truncate">a.n. ${escapeHtml(b.accountHolder)}</p>
+            </div>
+            <button type="button" onclick="copyTextToClipboard('${escapeHtml(b.accountNumber)}', 'Nomor rekening ${escapeHtml(b.bankName)} disalin!')" class="shrink-0 px-3 py-2 rounded-xl bg-white hover:bg-amber-50 text-espresso border border-borderwarm text-xs font-bold shadow-2xs transition-colors">
+              Salin
+            </button>
+          </div>
+        `).join('');
+
+        html += `
+          <div onclick="selectPaymentOption('Transfer Bank / E-Wallet')" class="cursor-pointer rounded-2xl border-2 transition-all p-4 ${isSelected ? 'border-amberwarm bg-white shadow-sm' : 'border-borderwarm bg-white/80 hover:border-amber-400'}">
+            <div class="flex items-center justify-between gap-2">
+              <div>
+                <h5 class="font-bold text-sm text-espresso">Transfer Bank / E-Wallet</h5>
+                <p class="text-[11px] text-cocoa">Transfer langsung ke rekening atau e-wallet toko</p>
+              </div>
+              <div class="w-5 h-5 rounded-full border-2 flex items-center justify-center ${isSelected ? 'border-amberwarm' : 'border-amber-900/30'}">
+                ${isSelected ? '<div class="w-2.5 h-2.5 rounded-full bg-amberwarm"></div>' : ''}
+              </div>
+            </div>
+
+            ${isSelected ? `
+              <div class="mt-4 pt-3 border-t border-borderwarm space-y-2.5" onclick="event.stopPropagation()">
+                ${bankCards}
+              </div>
+            ` : ''}
+          </div>
+        `;
+      }
+
+      if (paymentConfig.codEnabled) {
+        const isSelected = selectedPaymentMethod === 'COD Khusus Area Sampang Kota';
+        html += `
+          <div onclick="selectPaymentOption('COD Khusus Area Sampang Kota')" class="cursor-pointer rounded-2xl border-2 transition-all p-4 ${isSelected ? 'border-orange-500 bg-white shadow-sm' : 'border-borderwarm bg-white/80 hover:border-amber-400'}">
+            <div class="flex items-center justify-between gap-2">
+              <div>
+                <h5 class="font-bold text-sm text-espresso">COD Khusus Area Sampang Kota</h5>
+                <p class="text-[11px] text-cocoa">Bayar tunai saat kurir lokal mengantar pesanan</p>
+              </div>
+              <div class="w-5 h-5 rounded-full border-2 flex items-center justify-center ${isSelected ? 'border-orange-500' : 'border-amber-900/30'}">
+                ${isSelected ? '<div class="w-2.5 h-2.5 rounded-full bg-orange-500"></div>' : ''}
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      container.innerHTML = html;
+    }
+
+    function openQrisZoom() {
+      if (!paymentConfig.qrisImage) return;
+      document.getElementById('qrisZoomMerchant').textContent = paymentConfig.qrisMerchant || storeSettings.brandName;
+      document.getElementById('qrisZoomImage').src = paymentConfig.qrisImage;
+      document.getElementById('qrisDownloadBtn').href = paymentConfig.qrisImage;
+
+      const modal = document.getElementById('qrisZoomModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeQrisZoom() {
+      const modal = document.getElementById('qrisZoomModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    // Step 4: WhatsApp Order Summary
+    function prepareStep4Summary() {
+      const name = document.getElementById('custName').value.trim();
+      const phone = document.getElementById('custPhone').value.trim();
+      const area = document.getElementById('custArea').value;
+      const address = document.getElementById('custAddress').value.trim();
+      const notes = document.getElementById('custNotes').value.trim();
+
+      if (!name || !phone || !address) {
+        goToCheckoutStep(2);
+        return;
+      }
+
+      const orderId = 'SD-' + Math.floor(1000 + Math.random() * 9000);
+      let subtotal = 0;
+      const itemLines = cart.map((item, index) => {
+        const prod = products.find(p => p.id === item.id);
+        if (!prod) return '';
+        const lineTotal = prod.price * item.qty;
+        subtotal += lineTotal;
+        return `${index + 1}. ${prod.name} x${item.qty} = ${formatRupiah(lineTotal)}`;
+      }).filter(Boolean).join('\n');
+
+      let bankDetailLine = '';
+      if (selectedPaymentMethod === 'Transfer Bank / E-Wallet' && paymentConfig.bankAccounts.length > 0) {
+        const primaryBank = paymentConfig.bankAccounts[0];
+        bankDetailLine = ` (${primaryBank.bankName} - ${primaryBank.accountNumber} a.n. ${primaryBank.accountHolder})`;
+      }
+
+      const message =
+`Halo Admin *${storeSettings.brandName}* (${storeSettings.originCity})!
+Saya ingin memesan Homemade Artisan Cookies berikut:
+
+*ID Pesanan:* #${orderId}
+
+*RINCIAN PESANAN:*
+${itemLines}
+
+*Subtotal Produk:* ${formatRupiah(subtotal)}
+*(Belum termasuk ongkos kirim)*
+
+*DATA & ALAMAT PENERIMA:*
+• Nama: ${name}
+• No. WhatsApp: ${phone}
+• Wilayah: ${area}
+• Alamat Lengkap: ${address}${notes ? `\n• Catatan: ${notes}` : ''}
+
+*METODE PEMBAYARAN:*
+• ${selectedPaymentMethod}${bankDetailLine}
+
+Mohon konfirmasi total beserta ongkir ya kak. Saya akan melampirkan foto bukti pembayaran setelah pesan ini. Terima kasih!`;
+
+      const cleanWa = normalizeWaNumber(storeSettings.waNumber);
+      document.getElementById('waPreviewText').textContent = message;
+      document.getElementById('waDirectLink').href = `https://wa.me/${cleanWa}?text=${encodeURIComponent(message)}`;
+
+      currentCheckoutStep = 4;
+      renderCheckoutStepView();
+    }
+
+    function copyOrderText() {
+      const text = document.getElementById('waPreviewText').textContent;
+      copyTextToClipboard(text, 'Format pesanan berhasil disalin!');
+    }
+
+    // ==================== DISGUISED SELLER PANEL & PIN ====================
+    function triggerSellerAccess() {
+      if (storeSettings.sellerPin && !sellerUnlockedThisSession) {
+        document.getElementById('pinVerifyInput').value = '';
+        const pinModal = document.getElementById('pinVerifyModal');
+        pinModal.classList.remove('hidden');
+        pinModal.classList.add('flex');
+        setTimeout(() => document.getElementById('pinVerifyInput').focus(), 50);
+      } else {
+        openStoreModalDirectly();
+      }
+    }
+
+    function closePinModal() {
+      const pinModal = document.getElementById('pinVerifyModal');
+      pinModal.classList.add('hidden');
+      pinModal.classList.remove('flex');
+    }
+
+    function verifySellerPin() {
+      const entered = document.getElementById('pinVerifyInput').value.trim();
+      if (entered === storeSettings.sellerPin) {
+        sellerUnlockedThisSession = true;
+        closePinModal();
+        openStoreModalDirectly();
+        showToast('PIN terverifikasi!');
+      } else {
+        showToast('PIN salah, silakan coba lagi.');
+      }
+    }
+
+    function openStoreModalDirectly() {
+      const modal = document.getElementById('storeModal');
+      switchSellerTab('products');
+      renderOwnerMenuList();
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeStoreModal() {
+      const modal = document.getElementById('storeModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    let footerTapCount = 0;
+    let footerTapTimer = null;
+
+    function initSecretTriggers() {
+      const copyrightEl = document.getElementById('secretFooterCopyright');
+      if (copyrightEl) {
+        copyrightEl.addEventListener('click', () => {
+          footerTapCount += 1;
+          clearTimeout(footerTapTimer);
+          if (footerTapCount >= 5) {
+            footerTapCount = 0;
+            triggerSellerAccess();
+            return;
+          }
+          footerTapTimer = setTimeout(() => {
+            footerTapCount = 0;
+          }, 2500);
+        });
+      }
+
+      const searchStr = window.location.search.toLowerCase();
+      const hashStr = window.location.hash.toLowerCase();
+      if (searchStr.includes('admin') || hashStr === '#admin') {
+        setTimeout(() => triggerSellerAccess(), 250);
+      }
+    }
+
+    function switchSellerTab(tabName) {
+      ['products', 'payments', 'settings'].forEach(t => {
+        const btn = document.getElementById(`sellerTabBtn_${t}`);
+        const panel = document.getElementById(`sellerTabPanel_${t}`);
+        if (t === tabName) {
+          btn.className = 'px-4 py-2.5 text-xs sm:text-sm font-bold border-b-2 border-amberwarm text-espresso whitespace-nowrap';
+          panel.classList.remove('hidden');
+        } else {
+          btn.className = 'px-4 py-2.5 text-xs sm:text-sm font-semibold border-b-2 border-transparent text-cocoa hover:text-espresso whitespace-nowrap';
+          panel.classList.add('hidden');
+        }
+      });
+
+      if (tabName === 'payments') renderSellerPaymentsPanel();
+      if (tabName === 'settings') populateSellerSettingsForm();
+    }
+
+    function compressImageFile(file, maxWidth, quality, callback) {
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        const img = new Image();
+        img.onload = function() {
+          let width = img.width;
+          let height = img.height;
+          if (width > maxWidth) {
+            height = Math.round((height * maxWidth) / width);
+            width = maxWidth;
+          }
+          const canvas = document.createElement('canvas');
+          canvas.width = width;
+          canvas.height = height;
+          const ctx = canvas.getContext('2d');
+          ctx.drawImage(img, 0, 0, width, height);
+          callback(canvas.toDataURL('image/jpeg', quality));
+        };
+        img.src = e.target.result;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    // Tab 1: Products & Photo Management
+    function updateFormPhotoPreview(photoSrc) {
+      currentFormPhotoData = photoSrc || '';
+      const box = document.getElementById('formPhotoPreviewBox');
+      const removeBtn = document.getElementById('removePhotoBtn');
+
+      if (currentFormPhotoData) {
+        box.innerHTML = `<img src="${escapeHtml(currentFormPhotoData)}" alt="Preview" class="w-full h-full object-cover" />`;
+        removeBtn.classList.remove('hidden');
+      } else {
+        box.innerHTML = `<span class="text-[11px] font-semibold text-cocoa">Ilustrasi SVG Default Aktif</span>`;
+        removeBtn.classList.add('hidden');
+      }
+    }
+
+    function handlePhotoFileUpload(event) {
+      const file = event.target.files?.[0];
+      if (!file) return;
+      compressImageFile(file, 700, 0.78, (compressedDataUrl) => {
+        document.getElementById('prodPhotoUrl').value = '';
+        updateFormPhotoPreview(compressedDataUrl);
+        showToast('Foto dikompresi & siap disimpan!');
+      });
+    }
+
+    function handlePhotoUrlInput(urlVal) {
+      updateFormPhotoPreview(urlVal.trim());
+    }
+
+    function clearFormPhoto() {
+      document.getElementById('prodPhotoFile').value = '';
+      document.getElementById('prodPhotoUrl').value = '';
+      updateFormPhotoPreview('');
+      showToast('Foto dihapus, kembali ke ilustrasi SVG.');
+    }
+
+    function resetProductForm() {
+      document.getElementById('editProdId').value = '';
+      document.getElementById('prodName').value = '';
+      document.getElementById('prodCat').value = 'Soft & Chewy Cookies';
+      document.getElementById('prodPrice').value = '';
+      document.getElementById('prodShelfLife').value = '';
+      document.getElementById('prodBadge').value = 'Best Seller';
+      document.getElementById('prodStock').value = 'available';
+      document.getElementById('prodDesc').value = '';
+      document.getElementById('prodPhotoFile').value = '';
+      document.getElementById('prodPhotoUrl').value = '';
+      updateFormPhotoPreview('');
+
+      document.getElementById('productFormTitle').textContent = 'Tambah Varian Cookies Baru';
+      document.getElementById('saveProdBtn').textContent = '+ Simpan Produk';
+      document.getElementById('cancelEditBtn').classList.add('hidden');
+    }
+
+    function startEditProduct(productId) {
+      const prod = products.find(p => p.id === productId);
+      if (!prod) return;
+
+      document.getElementById('editProdId').value = prod.id;
+      document.getElementById('prodName').value = prod.name;
+      document.getElementById('prodCat').value = normalizeCookieCategory(prod.category);
+      document.getElementById('prodPrice').value = prod.price;
+      document.getElementById('prodShelfLife').value = prod.shelfLife || '';
+      document.getElementById('prodBadge').value = prod.badge || '';
+      document.getElementById('prodStock').value = prod.inStock === false ? 'soldout' : 'available';
+      document.getElementById('prodDesc').value = prod.desc || '';
+      document.getElementById('prodPhotoFile').value = '';
+
+      if (prod.photo && !prod.photo.startsWith('data:')) {
+        document.getElementById('prodPhotoUrl').value = prod.photo;
+      } else {
+        document.getElementById('prodPhotoUrl').value = '';
+      }
+      updateFormPhotoPreview(prod.photo || '');
+
+      document.getElementById('productFormTitle').textContent = `Edit Varian: ${prod.name}`;
+      document.getElementById('saveProdBtn').textContent = 'Simpan Perubahan';
+      document.getElementById('cancelEditBtn').classList.remove('hidden');
+
+      document.getElementById('productFormCard').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    function saveProductForm() {
+      const editId = document.getElementById('editProdId').value;
+      const name = document.getElementById('prodName').value.trim();
+      const category = normalizeCookieCategory(document.getElementById('prodCat').value);
+      const price = parseInt(document.getElementById('prodPrice').value, 10);
+      const shelfLife = document.getElementById('prodShelfLife').value.trim() || 'Tahan 14 hari suhu ruang (kemasan sealed)';
+      const badge = document.getElementById('prodBadge').value;
+      const inStock = document.getElementById('prodStock').value === 'available';
+      const desc = document.getElementById('prodDesc').value.trim() || 'Dipanggang segar dengan mentega wangi dan bahan pilihan.';
+
+      if (!name || isNaN(price) || price < 0) {
+        showToast('Mohon isi Nama Varian Cookies dan Harga dengan benar!');
+        return;
+      }
+
+      const defaultArt = category === 'Kue Kering & Toples'
+        ? 'cookie-nastar'
+        : (category === 'Hampers & Bundling' ? 'cookie-box' : 'cookie-classic');
+
+      if (editId) {
+        const idx = products.findIndex(p => p.id === editId);
+        if (idx !== -1) {
+          products[idx] = {
+            ...products[idx],
+            name, category, price, shelfLife, badge, inStock, desc,
+            photo: currentFormPhotoData
+          };
+        }
+      } else {
+        products.unshift({
+          id: 'ck-' + Date.now(),
+          name, category, price, shelfLife, badge, inStock, desc,
+          photo: currentFormPhotoData,
+          artType: defaultArt
+        });
+      }
+
+      if (persistAllStoreData()) {
+        resetProductForm();
+        renderMenu();
+        updateCartUI();
+        renderOwnerMenuList();
+        showToast(editId ? `Varian "${name}" diperbarui!` : `Varian "${name}" ditambahkan!`);
+      }
+    }
+
+    function deleteProduct(id) {
+      products = products.filter(p => p.id !== id);
+      cart = cart.filter(c => c.id !== id);
+      persistAllStoreData();
+      saveCart();
+      renderMenu();
+      renderOwnerMenuList();
+      if (document.getElementById('editProdId').value === id) resetProductForm();
+      showToast('Varian dihapus dari katalog.');
+    }
+
+    function renderOwnerMenuList() {
+      const list = document.getElementById('ownerMenuList');
+      document.getElementById('ownerProdCount').textContent = String(products.length);
+
+      list.innerHTML = products.map(p => {
+        const hasPhoto = Boolean(p.photo && p.photo.trim());
+        const thumb = hasPhoto
+          ? `<img src="${escapeHtml(p.photo)}" alt="${escapeHtml(p.name)}" class="w-12 h-12 rounded-xl object-cover shrink-0 border border-borderwarm" />`
+          : `<div class="w-12 h-12 rounded-xl bg-sand flex items-center justify-center shrink-0 p-1 border border-borderwarm">${getCookieArtworkSVG(p.artType, p.category, 'w-full h-full')}</div>`;
+
+        return `
+          <div class="py-3 flex items-center justify-between gap-3">
+            <div class="flex items-center gap-3 min-w-0 flex-1">
+              ${thumb}
+              <div class="min-w-0">
+                <div class="flex items-center gap-1.5">
+                  <p class="text-xs font-bold text-espresso truncate">${escapeHtml(p.name)}</p>
+                  ${p.inStock === false ? '<span class="px-1.5 py-0.5 rounded bg-red-100 text-red-700 text-[10px] font-bold">Habis</span>' : ''}
+                </div>
+                <p class="text-[11px] text-cocoa">${escapeHtml(p.category)} • <span class="font-bold text-amberwarm">${formatRupiah(p.price)}</span></p>
+              </div>
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <button type="button" onclick="startEditProduct('${p.id}')" class="px-3 py-1.5 rounded-lg bg-amber-100 hover:bg-amber-200 text-caramel text-xs font-bold transition-colors">
+                Edit
+              </button>
+              <button type="button" onclick="deleteProduct('${p.id}')" class="px-2.5 py-1.5 rounded-lg hover:bg-red-50 text-red-600 text-xs font-bold">
+                Hapus
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // Tab 2: QRIS & Bank
+    function renderSellerPaymentsPanel() {
+      document.getElementById('qrisEnabledToggle').checked = Boolean(paymentConfig.qrisEnabled);
+      document.getElementById('qrisMerchantInput').value = paymentConfig.qrisMerchant || storeSettings.brandName;
+      document.getElementById('bankEnabledToggle').checked = Boolean(paymentConfig.bankEnabled);
+      document.getElementById('codEnabledToggle').checked = Boolean(paymentConfig.codEnabled);
+
+      const qrisBox = document.getElementById('sellerQrisPreviewBox');
+      const delBtn = document.getElementById('deleteQrisBtn');
+      if (paymentConfig.qrisImage) {
+        qrisBox.innerHTML = `<img src="${escapeHtml(paymentConfig.qrisImage)}" alt="QRIS" class="w-full h-full object-contain rounded-lg" />`;
+        delBtn.classList.remove('hidden');
+      } else {
+        qrisBox.innerHTML = `<span class="text-[11px] font-semibold text-cocoa">Belum ada gambar QRIS</span>`;
+        delBtn.classList.add('hidden');
+      }
+
+      const bankListEl = document.getElementById('sellerBankList');
+      if (paymentConfig.bankAccounts.length === 0) {
+        bankListEl.innerHTML = `<p class="text-xs text-cocoa py-3 text-center">Belum ada rekening bank yang ditambahkan.</p>`;
+      } else {
+        bankListEl.innerHTML = paymentConfig.bankAccounts.map(b => `
+          <div class="py-3 flex items-center justify-between gap-3">
+            <div>
+              <span class="inline-block px-2 py-0.5 rounded bg-amber-100 text-caramel text-[10px] font-bold">${escapeHtml(b.bankName)}</span>
+              <p class="font-mono font-bold text-sm text-espresso mt-0.5">${escapeHtml(b.accountNumber)}</p>
+              <p class="text-[11px] text-cocoa">a.n. ${escapeHtml(b.accountHolder)}</p>
+            </div>
+            <button type="button" onclick="deleteBankAccount('${b.id}')" class="px-2.5 py-1.5 rounded-lg hover:bg-red-50 text-red-600 text-xs font-bold">
+              Hapus
+            </button>
+          </div>
+        `).join('');
+      }
+    }
+
+    function handleQrisUpload(event) {
+      const file = event.target.files?.[0];
+      if (!file) return;
+      compressImageFile(file, 700, 0.85, (dataUrl) => {
+        paymentConfig.qrisImage = dataUrl;
+        paymentConfig.qrisEnabled = true;
+        if (persistAllStoreData()) {
+          renderFooterPaymentBadges();
+          renderSellerPaymentsPanel();
+          showToast('Gambar QRIS berhasil diunggah!');
+        }
+      });
+    }
+
+    function removeQrisImage() {
+      paymentConfig.qrisImage = '';
+      document.getElementById('qrisFileInput').value = '';
+      persistAllStoreData();
+      renderFooterPaymentBadges();
+      renderSellerPaymentsPanel();
+      showToast('Gambar QRIS dihapus.');
+    }
+
+    function saveQrisSettings() {
+      paymentConfig.qrisMerchant = document.getElementById('qrisMerchantInput').value.trim() || storeSettings.brandName;
+      persistAllStoreData();
+      renderFooterPaymentBadges();
+      showToast('Nama Merchant QRIS disimpan!');
+    }
+
+    function togglePaymentFlag(flagKey, val) {
+      paymentConfig[flagKey] = val;
+      persistAllStoreData();
+      renderFooterPaymentBadges();
+      showToast('Pengaturan pembayaran diperbarui!');
+    }
+
+    function addBankAccount() {
+      const bankName = document.getElementById('newBankName').value.trim();
+      const accountNumber = document.getElementById('newBankNumber').value.trim();
+      const accountHolder = document.getElementById('newBankHolder').value.trim();
+
+      if (!bankName || !accountNumber || !accountHolder) {
+        showToast('Isi Nama Bank, Nomor Rekening, dan Atas Nama!');
+        return;
+      }
+
+      paymentConfig.bankAccounts.push({
+        id: 'bank-' + Date.now(),
+        bankName,
+        accountNumber,
+        accountHolder
+      });
+      paymentConfig.bankEnabled = true;
+
+      document.getElementById('newBankName').value = '';
+      document.getElementById('newBankNumber').value = '';
+      document.getElementById('newBankHolder').value = '';
+
+      persistAllStoreData();
+      renderFooterPaymentBadges();
+      renderSellerPaymentsPanel();
+      showToast(`Rekening ${bankName} ditambahkan!`);
+    }
+
+    function deleteBankAccount(bankId) {
+      paymentConfig.bankAccounts = paymentConfig.bankAccounts.filter(b => b.id !== bankId);
+      persistAllStoreData();
+      renderFooterPaymentBadges();
+      renderSellerPaymentsPanel();
+      showToast('Rekening dihapus.');
+    }
+
+    function renderFooterPaymentBadges() {
+      const container = document.getElementById('footerPaymentBadges');
+      const badges = [];
+      if (paymentConfig.qrisEnabled) {
+        badges.push(`<span class="px-3 py-1.5 rounded-xl bg-white border border-borderwarm text-xs font-bold text-espresso shadow-2xs">QRIS</span>`);
+      }
+      if (paymentConfig.bankEnabled && paymentConfig.bankAccounts.length > 0) {
+        const bankNames = paymentConfig.bankAccounts.map(b => b.bankName).join(' / ');
+        badges.push(`<span class="px-3 py-1.5 rounded-xl bg-white border border-borderwarm text-xs font-bold text-espresso shadow-2xs">${escapeHtml(bankNames)}</span>`);
+      }
+      if (paymentConfig.codEnabled) {
+        badges.push(`<span class="px-3 py-1.5 rounded-xl bg-white border border-borderwarm text-xs font-bold text-espresso shadow-2xs">COD Sampang Kota</span>`);
+      }
+      container.innerHTML = badges.join('');
+    }
+
+    // Tab 3: Info Toko, PIN & Permanenkan Web
+    function applyStoreSettingsUI() {
+      document.getElementById('navBrandName').textContent = storeSettings.brandName;
+      document.getElementById('navBrandSubtitle').textContent = storeSettings.tagline;
+      document.getElementById('footerBrandName').textContent = storeSettings.brandName;
+      document.getElementById('footerCopyrightBrand').textContent = storeSettings.brandName;
+      document.getElementById('footerOriginText').textContent = storeSettings.originCity;
+      document.getElementById('footerCopyrightOrigin').textContent = storeSettings.originCity;
+      document.getElementById('heroOriginText').textContent = storeSettings.originCity;
+      document.getElementById('footerWaDisplay').textContent = `+${normalizeWaNumber(storeSettings.waNumber)}`;
+      renderFooterPaymentBadges();
+    }
+
+    function populateSellerSettingsForm() {
+      document.getElementById('settingBrandName').value = storeSettings.brandName;
+      document.getElementById('settingTagline').value = storeSettings.tagline;
+      document.getElementById('settingWaNumber').value = storeSettings.waNumber;
+      document.getElementById('settingOriginCity').value = storeSettings.originCity;
+      document.getElementById('settingSellerPin').value = storeSettings.sellerPin || '';
+    }
+
+    function saveStoreSettings() {
+      const brandName = document.getElementById('settingBrandName').value.trim() || 'Sunrise Dessert';
+      const tagline = document.getElementById('settingTagline').value.trim() || 'Homemade Artisan Cookies • Sampang, Madura';
+      const wa = normalizeWaNumber(document.getElementById('settingWaNumber').value);
+      const city = document.getElementById('settingOriginCity').value.trim() || 'Sampang, Madura';
+      const sellerPin = document.getElementById('settingSellerPin').value.trim();
+
+      storeSettings = { brandName, tagline, waNumber: wa, originCity: city, sellerPin };
+      persistAllStoreData();
+      applyStoreSettingsUI();
+      showToast('Info toko & PIN berhasil disimpan!');
+    }
+
+    function resetDefaultCatalog() {
+      products = sanitizeProductsList(EMBEDDED_DEFAULT.products, []);
+      persistAllStoreData();
+      resetProductForm();
+      renderMenu();
+      renderOwnerMenuList();
+      showToast('Data katalog dikembalikan ke bawaan.');
+    }
+
+    function downloadStandaloneHTML() {
+      try {
+        const docClone = document.documentElement.cloneNode(true);
+
+        ['storeModal', 'productDetailModal', 'qrisZoomModal', 'pinVerifyModal'].forEach(id => {
+          const el = docClone.querySelector(`#${id}`);
+          if (el) {
+            el.classList.add('hidden');
+            el.classList.remove('flex');
+          }
+        });
+        const cloneOverlay = docClone.querySelector('#cartOverlay');
+        if (cloneOverlay) cloneOverlay.classList.add('hidden');
+        const cloneDrawer = docClone.querySelector('#cartDrawer');
+        if (cloneDrawer) cloneDrawer.classList.add('translate-x-full');
+
+        // Safely serialize JSON and escape closing script tags to prevent HTML corruption
+        const embeddedScript = docClone.querySelector('#embedded-store-data');
+        if (embeddedScript) {
+          const safeJson = JSON.stringify({
+            settings: storeSettings,
+            paymentConfig: paymentConfig,
+            products: products
+          }, null, 2).replace(/<\/script/gi, '<\\/script');
+          embeddedScript.textContent = '\n' + safeJson + '\n  ';
+        }
+
+        const fullHtml = '<!DOCTYPE html>\n' + docClone.outerHTML;
+        const blob = new Blob([fullHtml], { type: 'text/html;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'index.html';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+
+        showToast('File index.html terbaru berhasil diunduh! Siap di-upload.');
+      } catch (err) {
+        showToast('Gagal mengunduh file HTML: ' + err.message);
+      }
+    }
+
+    function exportJsonBackup() {
+      const dataStr = JSON.stringify({ settings: storeSettings, paymentConfig, products }, null, 2);
+      const blob = new Blob([dataStr], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'sunrise-dessert-cookies-backup.json';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast('Backup JSON berhasil diunduh!');
+    }
+
+    function importJsonBackup(event) {
+      const file = event.target.files?.[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        try {
+          const parsed = JSON.parse(e.target.result);
+          if (Array.isArray(parsed.products)) {
+            products = sanitizeProductsList(parsed.products, EMBEDDED_DEFAULT.products);
+          }
+          if (parsed.settings) {
+            storeSettings = Object.assign({}, storeSettings, parsed.settings);
+            storeSettings.waNumber = normalizeWaNumber(storeSettings.waNumber);
+          }
+          if (parsed.paymentConfig) {
+            paymentConfig = Object.assign({}, paymentConfig, parsed.paymentConfig);
+          }
+
+          persistAllStoreData();
+          applyStoreSettingsUI();
+          renderMenu();
+          updateCartUI();
+          populateSellerSettingsForm();
+          renderSellerPaymentsPanel();
+          renderOwnerMenuList();
+          showToast('Data backup JSON berhasil dipulihkan!');
+        } catch (err) {
+          showToast('Format file JSON tidak valid.');
+        }
+      };
+      reader.readAsText(file);
+    }
+
+    // ==================== APP INITIALIZATION ====================
+    window.addEventListener('DOMContentLoaded', () => {
+      try {
+        applyStoreSettingsUI();
+        renderMenu();
+        updateCartUI();
+        initSecretTriggers();
+      } catch (err) {
+        console.error('Initialization recovery:', err);
+        try { localStorage.removeItem(STORE_STORAGE_KEY); } catch (_) {}
+      }
+    });
+  </script>
+</body>
+</html>
